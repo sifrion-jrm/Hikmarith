@@ -1,0 +1,26 @@
+/*
+    Problem: <ID> - <Title>
+    Rating: <rating>
+    Link: https://codeforces.com/problemset/problem/<contest>/<index>
+    Topics: <topics>
+    Learning method: Independent / Hinted / Editorial
+    Verdict: <actual verdict, or unverified>
+
+    Approach:
+    <Explain why the method works in a few lines.>
+
+    Time complexity: O(...)
+    Auxiliary space complexity: O(...)
+    Source/credit: <if applicable>
+*/
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    // Your solution here.
+    return 0;
+}

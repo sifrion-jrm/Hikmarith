@@ -1,0 +1,26 @@
+# Local editor and Competitive Programming Helper data
+.cph/
+.vscode/
+.idea/
+
+# Compiled programs and build artifacts
+*.out
+*.exe
+*.o
+*.obj
+*.d
+*.gch
+build/
+bin/
+a.out
+
+# Local tests and caches
+input.txt
+output.txt
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.DS_Store
+.env
+.env.*

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+<title id="title">Hikmarith — Wisdom through logic</title><desc id="desc">Gold geometric emblem and serif wordmark on a deep green background.</desc>
+<rect width="1280" height="640" rx="24" fill="#101C19"/>
+<g stroke="#C9AF73" stroke-width="3.57" fill="none" stroke-linejoin="round">
+ <circle cx="640" cy="184" r="105"/><polygon points="640.000,79.000 714.246,109.754 745.000,184.000 714.246,258.246 640.000,289.000 565.754,258.246 535.000,184.000 565.754,109.754"/>
+ <rect x="588.55" y="132.55" width="102.89999999999999" height="102.89999999999999"/>
+ <path d="M640 109.45 L714.55 184 L640 258.55 L565.45 184 Z"/>
+ <circle cx="640" cy="184" r="24.674999999999997"/><circle cx="640" cy="184" r="6.825" fill="#C9AF73"/>
+ </g>
+<text x="640" y="400" text-anchor="middle" fill="#E4D5B2" font-family="Georgia, DejaVu Serif, serif" font-size="82" letter-spacing="16">HIKMARITH</text>
+<text x="640" y="473" text-anchor="middle" fill="#C9AF73" font-family="DejaVu Sans, sans-serif" font-size="25" letter-spacing="9">WISDOM THROUGH LOGIC</text>
+<path d="M365 525H915" stroke="#C9AF73" stroke-width="2" opacity=".48"/>
+</svg>

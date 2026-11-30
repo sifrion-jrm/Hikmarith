@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Hikmarith geometric emblem"><rect width="512" height="512" rx="48" fill="#101C19"/><g stroke="#C9AF73" stroke-width="5.64" fill="none" stroke-linejoin="round">
+ <circle cx="256" cy="256" r="166"/><polygon points="256.000,90.000 373.380,138.620 422.000,256.000 373.380,373.380 256.000,422.000 138.620,373.380 90.000,256.000 138.620,138.620"/>
+ <rect x="174.66" y="174.66" width="162.68" height="162.68"/>
+ <path d="M256 138.14 L373.86 256 L256 373.86 L138.14 256 Z"/>
+ <circle cx="256" cy="256" r="39.01"/><circle cx="256" cy="256" r="10.790000000000001" fill="#C9AF73"/>
+ </g></svg>
