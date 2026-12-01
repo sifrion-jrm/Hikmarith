@@ -1,5 +1,9 @@
-# 800-rated problems
+[Hikmarith](../) / Archive / 800
 
-Start with implementation, basic mathematics, conditions, strings and arrays. Read the [study guide](../docs/learning-guide.md) before looking at solutions.
+# 800 — Fundamentals
 
-See the [problem index](../docs/problem-index.md) for archived files. Existing solutions keep their names; new ones can use `4A_Watermelon.cpp` style naming.
+Implementation · Strings · Arrays · Elementary mathematics
+
+C++ solutions for 800-rated Codeforces problems. New solutions appear in this folder whenever they are pushed.
+
+[Practice on Codeforces ↗](https://codeforces.com/problemset?tags=800-800)
