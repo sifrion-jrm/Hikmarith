@@ -1,16 +1,17 @@
 {
   "version": 1,
-  "archiveUpdatedAt": null,
+  "archiveUpdatedAt": "2026-12-05T12:17:06.830058+00:00",
   "archive": [
     {
-      "path": "800/A_Bit.cpp",
+      "path": "800/A_Watermelon.cpp",
       "rating": 800,
-      "name": "Bit++",
-      "id": "282A",
-      "contestId": 282,
+      "name": "Watermelon",
+      "id": "4A",
+      "contestId": 4,
       "index": "A",
       "tags": [
-        "implementation"
+        "brute force",
+        "math"
       ],
       "date": "2026-11-30"
     },
@@ -28,17 +29,16 @@
       "date": "2026-12-05"
     },
     {
-      "path": "800/A_Next_Round.cpp",
+      "path": "800/A_Way_Too_Long_Words.cpp",
       "rating": 800,
-      "name": "Next Round",
-      "id": "158A",
-      "contestId": 158,
+      "name": "Way Too Long Words",
+      "id": "71A",
+      "contestId": 71,
       "index": "A",
       "tags": [
-        "*special",
-        "implementation"
+        "strings"
       ],
-      "date": "2026-12-05"
+      "date": "2026-11-30"
     },
     {
       "path": "800/A_Petya_and_Strings.cpp",
@@ -50,6 +50,19 @@
       "tags": [
         "implementation",
         "strings"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Next_Round.cpp",
+      "rating": 800,
+      "name": "Next Round",
+      "id": "158A",
+      "contestId": 158,
+      "index": "A",
+      "tags": [
+        "*special",
+        "implementation"
       ],
       "date": "2026-12-05"
     },
@@ -67,27 +80,14 @@
       "date": "2026-11-30"
     },
     {
-      "path": "800/A_Watermelon.cpp",
+      "path": "800/A_Bit.cpp",
       "rating": 800,
-      "name": "Watermelon",
-      "id": "4A",
-      "contestId": 4,
+      "name": "Bit++",
+      "id": "282A",
+      "contestId": 282,
       "index": "A",
       "tags": [
-        "brute force",
-        "math"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "path": "800/A_Way_Too_Long_Words.cpp",
-      "rating": 800,
-      "name": "Way Too Long Words",
-      "id": "71A",
-      "contestId": 71,
-      "index": "A",
-      "tags": [
-        "strings"
+        "implementation"
       ],
       "date": "2026-11-30"
     }
@@ -106,6 +106,401 @@
     ]
   },
   "handle": "EtherealMashfe",
-  "codeforces": null,
-  "cfError": "First Codeforces synchronization pending."
+  "codeforces": {
+    "updatedAt": "2026-12-05T12:17:06.830025+00:00",
+    "profile": {
+      "handle": "EtherealMashfe",
+      "rating": 465,
+      "maxRating": 465,
+      "rank": "newbie",
+      "maxRank": "newbie"
+    },
+    "history": [
+      {
+        "contestId": 2250,
+        "contestName": "Codeforces Round 1112 (Div. 2)",
+        "ratingUpdateTimeSeconds": 1785085500,
+        "oldRating": 0,
+        "newRating": 465,
+        "rank": 5050
+      }
+    ],
+    "solved": [
+      {
+        "id": "4A",
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "math"
+        ],
+        "date": "2026-07-03"
+      },
+      {
+        "id": "71A",
+        "contestId": 71,
+        "index": "A",
+        "name": "Way Too Long Words",
+        "rating": 800,
+        "tags": [
+          "strings"
+        ],
+        "date": "2026-07-25"
+      },
+      {
+        "id": "231A",
+        "contestId": 231,
+        "index": "A",
+        "name": "Team",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "greedy"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "282A",
+        "contestId": 282,
+        "index": "A",
+        "name": "Bit++",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "50A",
+        "contestId": 50,
+        "index": "A",
+        "name": "Domino piling",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "158A",
+        "contestId": 158,
+        "index": "A",
+        "name": "Next Round",
+        "rating": 800,
+        "tags": [
+          "*special",
+          "implementation"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "263A",
+        "contestId": 263,
+        "index": "A",
+        "name": "Beautiful Matrix",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "2250A",
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "math"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "2250B",
+        "contestId": 2250,
+        "index": "B",
+        "name": "String Construction",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "2250C",
+        "contestId": 2250,
+        "index": "C",
+        "name": "Rank Subsequence",
+        "rating": 1300,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "date": "2026-07-26"
+      },
+      {
+        "id": "112A",
+        "contestId": 112,
+        "index": "A",
+        "name": "Petya and Strings",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-05"
+      }
+    ],
+    "submissions": 30,
+    "truncated": false,
+    "recent": [
+      {
+        "id": 400933038,
+        "contestId": 112,
+        "index": "A",
+        "name": "Petya and Strings",
+        "verdict": "OK",
+        "time": 1796463791
+      },
+      {
+        "id": 400932757,
+        "contestId": 112,
+        "index": "A",
+        "name": "Petya and Strings",
+        "verdict": "OK",
+        "time": 1796463613
+      },
+      {
+        "id": 400600562,
+        "contestId": 50,
+        "index": "A",
+        "name": "Domino piling",
+        "verdict": "OK",
+        "time": 1796199362
+      },
+      {
+        "id": 400533635,
+        "contestId": 158,
+        "index": "A",
+        "name": "Next Round",
+        "verdict": "OK",
+        "time": 1796137299
+      },
+      {
+        "id": 400533069,
+        "contestId": 158,
+        "index": "A",
+        "name": "Next Round",
+        "verdict": "WRONG_ANSWER",
+        "time": 1796137014
+      },
+      {
+        "id": 399721811,
+        "contestId": 231,
+        "index": "A",
+        "name": "Team",
+        "verdict": "OK",
+        "time": 1795536392
+      },
+      {
+        "id": 399711688,
+        "contestId": 71,
+        "index": "A",
+        "name": "Way Too Long Words",
+        "verdict": "OK",
+        "time": 1795530614
+      },
+      {
+        "id": 399709476,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "OK",
+        "time": 1795529360
+      },
+      {
+        "id": 398059136,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "OK",
+        "time": 1794329709
+      },
+      {
+        "id": 398058599,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "WRONG_ANSWER",
+        "time": 1794329398
+      },
+      {
+        "id": 384419823,
+        "contestId": 2250,
+        "index": "C",
+        "name": "Rank Subsequence",
+        "verdict": "OK",
+        "time": 1785084484
+      },
+      {
+        "id": 384419416,
+        "contestId": 2250,
+        "index": "B",
+        "name": "String Construction",
+        "verdict": "OK",
+        "time": 1785084377
+      },
+      {
+        "id": 384415209,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "OK",
+        "time": 1785083457
+      },
+      {
+        "id": 384414652,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785083351
+      },
+      {
+        "id": 384414542,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785083329
+      },
+      {
+        "id": 384414225,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785083266
+      },
+      {
+        "id": 384413372,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785083104
+      },
+      {
+        "id": 384412914,
+        "contestId": 2250,
+        "index": "A",
+        "name": "Threshold Movement",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785083018
+      },
+      {
+        "id": 384299136,
+        "contestId": 263,
+        "index": "A",
+        "name": "Beautiful Matrix",
+        "verdict": "OK",
+        "time": 1785051974
+      },
+      {
+        "id": 384292734,
+        "contestId": 158,
+        "index": "A",
+        "name": "Next Round",
+        "verdict": "OK",
+        "time": 1785048837
+      },
+      {
+        "id": 384290917,
+        "contestId": 50,
+        "index": "A",
+        "name": "Domino piling",
+        "verdict": "OK",
+        "time": 1785047941
+      },
+      {
+        "id": 384290462,
+        "contestId": 158,
+        "index": "A",
+        "name": "Next Round",
+        "verdict": "WRONG_ANSWER",
+        "time": 1785047732
+      },
+      {
+        "id": 384289676,
+        "contestId": 282,
+        "index": "A",
+        "name": "Bit++",
+        "verdict": "OK",
+        "time": 1785047351
+      },
+      {
+        "id": 384288171,
+        "contestId": 231,
+        "index": "A",
+        "name": "Team",
+        "verdict": "OK",
+        "time": 1785046612
+      },
+      {
+        "id": 384287142,
+        "contestId": 71,
+        "index": "A",
+        "name": "Way Too Long Words",
+        "verdict": "OK",
+        "time": 1785046040
+      },
+      {
+        "id": 384284679,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "OK",
+        "time": 1785044737
+      },
+      {
+        "id": 384180885,
+        "contestId": 71,
+        "index": "A",
+        "name": "Way Too Long Words",
+        "verdict": "OK",
+        "time": 1784972090
+      },
+      {
+        "id": 384178428,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "OK",
+        "time": 1784970937
+      },
+      {
+        "id": 384177120,
+        "contestId": 71,
+        "index": "A",
+        "name": "Way Too Long Words",
+        "verdict": "WRONG_ANSWER",
+        "time": 1784970423
+      },
+      {
+        "id": 381122027,
+        "contestId": 4,
+        "index": "A",
+        "name": "Watermelon",
+        "verdict": "OK",
+        "time": 1783075649
+      }
+    ]
+  },
+  "cfError": null
 }
