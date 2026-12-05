@@ -1,0 +1,40 @@
+{
+  "800/A_Bit.cpp": {
+    "contestId": 282,
+    "index": "A",
+    "name": "Bit++",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
+  "800/A_Team.cpp": {
+    "contestId": 231,
+    "index": "A",
+    "name": "Team",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "greedy"
+    ]
+  },
+  "800/A_Watermelon.cpp": {
+    "contestId": 4,
+    "index": "A",
+    "name": "Watermelon",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "math"
+    ]
+  },
+  "800/A_Way_Too_Long_Words.cpp": {
+    "contestId": 71,
+    "index": "A",
+    "name": "Way Too Long Words",
+    "rating": 800,
+    "tags": [
+      "strings"
+    ]
+  }
+}
