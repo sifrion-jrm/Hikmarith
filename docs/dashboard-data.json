@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "archiveUpdatedAt": null,
+  "archive": [
+    {
+      "path": "800/A_Bit.cpp",
+      "rating": 800,
+      "name": "Bit++",
+      "id": "282A",
+      "contestId": 282,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Domino_piling.cpp",
+      "rating": 800,
+      "name": "Domino piling",
+      "id": "50A",
+      "contestId": 50,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Next_Round.cpp",
+      "rating": 800,
+      "name": "Next Round",
+      "id": "158A",
+      "contestId": 158,
+      "index": "A",
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Petya_and_Strings.cpp",
+      "rating": 800,
+      "name": "Petya and Strings",
+      "id": "112A",
+      "contestId": 112,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Team.cpp",
+      "rating": 800,
+      "name": "Team",
+      "id": "231A",
+      "contestId": 231,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "greedy"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Watermelon.cpp",
+      "rating": 800,
+      "name": "Watermelon",
+      "id": "4A",
+      "contestId": 4,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Way_Too_Long_Words.cpp",
+      "rating": 800,
+      "name": "Way Too Long Words",
+      "id": "71A",
+      "contestId": 71,
+      "index": "A",
+      "tags": [
+        "strings"
+      ],
+      "date": "2026-11-30"
+    }
+  ],
+  "config": {
+    "target_per_rating": 50,
+    "weekly_target": 10,
+    "ratings": [
+      800,
+      900,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400
+    ]
+  },
+  "handle": "EtherealMashfe",
+  "codeforces": null,
+  "cfError": "First Codeforces synchronization pending."
+}
