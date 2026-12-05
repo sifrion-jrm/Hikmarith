@@ -21,7 +21,7 @@
 ## The archive
 
 <!-- ARCHIVE:START -->
-**7 archived files** · **4 matched problems** · **5 topics** · **7/10 files this week**
+**7 archived files** · **7 matched problems** · **6 topics** · **7/10 files this week**
 
 | Rating | Archived | Practice target | Browse |
 | :--- | ---: | :--- | :--- |

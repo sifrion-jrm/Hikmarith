@@ -8,6 +8,36 @@
       "implementation"
     ]
   },
+  "800/A_Domino_piling.cpp": {
+    "contestId": 50,
+    "index": "A",
+    "name": "Domino piling",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "math"
+    ]
+  },
+  "800/A_Next_Round.cpp": {
+    "contestId": 158,
+    "index": "A",
+    "name": "Next Round",
+    "rating": 800,
+    "tags": [
+      "*special",
+      "implementation"
+    ]
+  },
+  "800/A_Petya_and_Strings.cpp": {
+    "contestId": 112,
+    "index": "A",
+    "name": "Petya and Strings",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ]
+  },
   "800/A_Team.cpp": {
     "contestId": 231,
     "index": "A",
