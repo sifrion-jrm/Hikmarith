@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-09T15:06:53.675558+00:00",
+  "archiveUpdatedAt": "2026-12-09T16:47:37.129463+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -80,6 +80,20 @@
       "date": "2026-11-30"
     },
     {
+      "path": "800/A_Boy_or_Girl.cpp",
+      "rating": 800,
+      "name": "Boy or Girl",
+      "id": "236A",
+      "contestId": 236,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-09"
+    },
+    {
       "path": "800/A_Bit.cpp",
       "rating": 800,
       "name": "Bit++",
@@ -107,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-09T15:06:53.675534+00:00",
+    "updatedAt": "2026-12-09T16:47:37.129437+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -255,11 +269,32 @@
           "strings"
         ],
         "date": "2026-12-05"
+      },
+      {
+        "id": "236A",
+        "contestId": 236,
+        "index": "A",
+        "name": "Boy or Girl",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-09"
       }
     ],
-    "submissions": 31,
+    "submissions": 32,
     "truncated": false,
     "recent": [
+      {
+        "id": 401477174,
+        "contestId": 236,
+        "index": "A",
+        "name": "Boy or Girl",
+        "verdict": "OK",
+        "time": 1796834191
+      },
       {
         "id": 401393793,
         "contestId": 50,
@@ -491,14 +526,6 @@
         "name": "Watermelon",
         "verdict": "OK",
         "time": 1784970937
-      },
-      {
-        "id": 384177120,
-        "contestId": 71,
-        "index": "A",
-        "name": "Way Too Long Words",
-        "verdict": "WRONG_ANSWER",
-        "time": 1784970423
       }
     ]
   },

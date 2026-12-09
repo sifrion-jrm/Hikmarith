@@ -7,7 +7,7 @@ Implementation · Strings · Arrays · Elementary mathematics
 [Practice on Codeforces](https://codeforces.com/problemset?tags=800-800) · [All topics](../docs/topics.md)
 
 <!-- ARCHIVE:START -->
-**7 archived files** · Target: 50
+**8 archived files** · Target: 50
 
 | # | Problem | Codeforces | Topics | Source |
 | ---: | :--- | :--- | :--- | :--- |
@@ -17,7 +17,8 @@ Implementation · Strings · Arrays · Elementary mathematics
 | 4 | Petya and Strings | [112A](https://codeforces.com/problemset/problem/112/A) | implementation, strings | [C++](../800/A_Petya_and_Strings.cpp) |
 | 5 | Next Round | [158A](https://codeforces.com/problemset/problem/158/A) | *special, implementation | [C++](../800/A_Next_Round.cpp) |
 | 6 | Team | [231A](https://codeforces.com/problemset/problem/231/A) | brute force, greedy | [C++](../800/A_Team.cpp) |
-| 7 | Bit++ | [282A](https://codeforces.com/problemset/problem/282/A) | implementation | [C++](../800/A_Bit.cpp) |
+| 7 | Boy or Girl | [236A](https://codeforces.com/problemset/problem/236/A) | brute force, implementation, strings | [C++](../800/A_Boy_or_Girl.cpp) |
+| 8 | Bit++ | [282A](https://codeforces.com/problemset/problem/282/A) | implementation | [C++](../800/A_Bit.cpp) |
 <!-- ARCHIVE:END -->
 
 Original editor-generated filenames are preserved. The table above is generated automatically; no manual numbering is needed.

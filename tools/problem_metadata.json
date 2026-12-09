@@ -8,6 +8,17 @@
       "implementation"
     ]
   },
+  "800/A_Boy_or_Girl.cpp": {
+    "contestId": 236,
+    "index": "A",
+    "name": "Boy or Girl",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "strings"
+    ]
+  },
   "800/A_Domino_piling.cpp": {
     "contestId": 50,
     "index": "A",

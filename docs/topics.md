@@ -6,11 +6,11 @@ Tags come from matched Codeforces problems. One file can appear under several to
 
 | Topic | Files |
 | :--- | ---: |
-| implementation | 3 |
-| brute force | 2 |
+| implementation | 4 |
+| brute force | 3 |
+| strings | 3 |
 | math | 2 |
 | greedy | 2 |
-| strings | 2 |
 | *special | 1 |
 
 ## *special
@@ -25,6 +25,7 @@ Tags come from matched Codeforces problems. One file can appear under several to
 | ---: | :--- | :--- | :--- | :--- |
 | 1 | Watermelon | [4A](https://codeforces.com/problemset/problem/4/A) | brute force, math | [C++](../800/A_Watermelon.cpp) |
 | 2 | Team | [231A](https://codeforces.com/problemset/problem/231/A) | brute force, greedy | [C++](../800/A_Team.cpp) |
+| 3 | Boy or Girl | [236A](https://codeforces.com/problemset/problem/236/A) | brute force, implementation, strings | [C++](../800/A_Boy_or_Girl.cpp) |
 
 ## greedy
 
@@ -39,7 +40,8 @@ Tags come from matched Codeforces problems. One file can appear under several to
 | ---: | :--- | :--- | :--- | :--- |
 | 1 | Petya and Strings | [112A](https://codeforces.com/problemset/problem/112/A) | implementation, strings | [C++](../800/A_Petya_and_Strings.cpp) |
 | 2 | Next Round | [158A](https://codeforces.com/problemset/problem/158/A) | *special, implementation | [C++](../800/A_Next_Round.cpp) |
-| 3 | Bit++ | [282A](https://codeforces.com/problemset/problem/282/A) | implementation | [C++](../800/A_Bit.cpp) |
+| 3 | Boy or Girl | [236A](https://codeforces.com/problemset/problem/236/A) | brute force, implementation, strings | [C++](../800/A_Boy_or_Girl.cpp) |
+| 4 | Bit++ | [282A](https://codeforces.com/problemset/problem/282/A) | implementation | [C++](../800/A_Bit.cpp) |
 
 ## math
 
@@ -54,3 +56,4 @@ Tags come from matched Codeforces problems. One file can appear under several to
 | ---: | :--- | :--- | :--- | :--- |
 | 1 | Way Too Long Words | [71A](https://codeforces.com/problemset/problem/71/A) | strings | [C++](../800/A_Way_Too_Long_Words.cpp) |
 | 2 | Petya and Strings | [112A](https://codeforces.com/problemset/problem/112/A) | implementation, strings | [C++](../800/A_Petya_and_Strings.cpp) |
+| 3 | Boy or Girl | [236A](https://codeforces.com/problemset/problem/236/A) | brute force, implementation, strings | [C++](../800/A_Boy_or_Girl.cpp) |
