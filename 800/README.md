@@ -21,4 +21,4 @@ Implementation · Strings · Arrays · Elementary mathematics
 | 8 | Bit++ | [282A](https://codeforces.com/problemset/problem/282/A) | implementation | [C++](../800/A_Bit.cpp) |
 <!-- ARCHIVE:END -->
 
-Original editor-generated filenames are preserved. The table above is generated automatically; no manual numbering is needed.
+Original editor-generated filenames are preserved. The linked table is generated automatically; no manual numbering is needed.
