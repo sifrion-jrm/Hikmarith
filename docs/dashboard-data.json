@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-09T05:11:10.474112+00:00",
+  "archiveUpdatedAt": "2026-12-09T06:57:37.747899+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -107,7 +107,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-09T05:11:10.474083+00:00",
+    "updatedAt": "2026-12-09T06:57:37.747875+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -257,9 +257,17 @@
         "date": "2026-12-05"
       }
     ],
-    "submissions": 30,
+    "submissions": 31,
     "truncated": false,
     "recent": [
+      {
+        "id": 401393793,
+        "contestId": 50,
+        "index": "A",
+        "name": "Domino piling",
+        "verdict": "OK",
+        "time": 1796795500
+      },
       {
         "id": 400933038,
         "contestId": 112,
@@ -491,14 +499,6 @@
         "name": "Way Too Long Words",
         "verdict": "WRONG_ANSWER",
         "time": 1784970423
-      },
-      {
-        "id": 381122027,
-        "contestId": 4,
-        "index": "A",
-        "name": "Watermelon",
-        "verdict": "OK",
-        "time": 1783075649
       }
     ]
   },
