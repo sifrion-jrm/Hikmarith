@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-11T17:49:25.655717+00:00",
+  "archiveUpdatedAt": "2026-12-11T19:44:15.796323+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -121,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-11T17:49:25.655687+00:00",
+    "updatedAt": "2026-12-11T19:44:15.796299+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -308,11 +308,32 @@
           "strings"
         ],
         "date": "2026-12-11"
+      },
+      {
+        "id": "381A",
+        "contestId": 381,
+        "index": "A",
+        "name": "Sereja and Dima",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "implementation",
+          "two pointers"
+        ],
+        "date": "2026-12-12"
       }
     ],
-    "submissions": 34,
+    "submissions": 35,
     "truncated": false,
     "recent": [
+      {
+        "id": 401793609,
+        "contestId": 381,
+        "index": "A",
+        "name": "Sereja and Dima",
+        "verdict": "OK",
+        "time": 1797012865
+      },
       {
         "id": 401787993,
         "contestId": 339,
@@ -544,14 +565,6 @@
         "name": "Way Too Long Words",
         "verdict": "OK",
         "time": 1785046040
-      },
-      {
-        "id": 384284679,
-        "contestId": 4,
-        "index": "A",
-        "name": "Watermelon",
-        "verdict": "OK",
-        "time": 1785044737
       }
     ]
   },

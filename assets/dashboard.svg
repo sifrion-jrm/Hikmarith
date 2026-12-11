@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" role="img" aria-label="Hikmarith archive dashboard">
 <rect width="1000" height="660" rx="16" fill="#101C19"/>
 <text x="32" y="42" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#C9AF73">HIKMARITH  /  ARCHIVE INTELLIGENCE</text>
-<text x="32" y="65" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">As of 2026-12-11 · Bangladesh time · source files, not verdicts</text>
+<text x="32" y="65" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">As of 2026-12-12 · Bangladesh time · source files, not verdicts</text>
 <rect x="32" y="83" width="222" height="92" rx="6" fill="#1A2A24"/>
 <text x="47" y="108" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#C9AF73">ARCHIVED</text>
 <text x="47" y="151" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E4D5B2">8</text>
@@ -75,38 +75,38 @@
 <rect x="32" y="457" width="936" height="171" rx="6" fill="#1A2A24"/>
 <text x="50" y="484" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#C9AF73">ARCHIVE ACTIVITY  /  LAST 28 DAYS</text>
 <text x="50" y="509" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#A5B4A9">This week: 1/10    ·    Best streak: 1 days    ·    Active days: 3</text>
-<g><title>2026-11-14: 0 new files</title><rect x="50" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<text x="50" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">14 Nov</text>
-<g><title>2026-11-15: 0 new files</title><rect x="82" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-16: 0 new files</title><rect x="114" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-17: 0 new files</title><rect x="146" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-18: 0 new files</title><rect x="178" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-19: 0 new files</title><rect x="210" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-20: 0 new files</title><rect x="242" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-21: 0 new files</title><rect x="274" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<text x="274" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">21 Nov</text>
-<g><title>2026-11-22: 0 new files</title><rect x="306" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-23: 0 new files</title><rect x="338" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-24: 0 new files</title><rect x="370" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-25: 0 new files</title><rect x="402" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-26: 0 new files</title><rect x="434" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-27: 0 new files</title><rect x="466" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-28: 0 new files</title><rect x="498" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<text x="498" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">28 Nov</text>
-<g><title>2026-11-29: 0 new files</title><rect x="530" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-11-30: 4 new files</title><rect x="562" y="526" width="25" height="33" rx="4" fill="#C9AF73"/></g>
-<g><title>2026-12-01: 0 new files</title><rect x="594" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-02: 0 new files</title><rect x="626" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-03: 0 new files</title><rect x="658" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-04: 0 new files</title><rect x="690" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-05: 3 new files</title><rect x="722" y="526" width="25" height="33" rx="4" fill="#91AE77"/></g>
-<text x="722" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">05 Dec</text>
-<g><title>2026-12-06: 0 new files</title><rect x="754" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-07: 0 new files</title><rect x="786" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-08: 0 new files</title><rect x="818" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-09: 1 new files</title><rect x="850" y="526" width="25" height="33" rx="4" fill="#41644D"/></g>
-<g><title>2026-12-10: 0 new files</title><rect x="882" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
-<g><title>2026-12-11: 0 new files</title><rect x="914" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-15: 0 new files</title><rect x="50" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<text x="50" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">15 Nov</text>
+<g><title>2026-11-16: 0 new files</title><rect x="82" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-17: 0 new files</title><rect x="114" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-18: 0 new files</title><rect x="146" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-19: 0 new files</title><rect x="178" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-20: 0 new files</title><rect x="210" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-21: 0 new files</title><rect x="242" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-22: 0 new files</title><rect x="274" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<text x="274" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">22 Nov</text>
+<g><title>2026-11-23: 0 new files</title><rect x="306" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-24: 0 new files</title><rect x="338" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-25: 0 new files</title><rect x="370" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-26: 0 new files</title><rect x="402" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-27: 0 new files</title><rect x="434" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-28: 0 new files</title><rect x="466" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-11-29: 0 new files</title><rect x="498" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<text x="498" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">29 Nov</text>
+<g><title>2026-11-30: 4 new files</title><rect x="530" y="526" width="25" height="33" rx="4" fill="#C9AF73"/></g>
+<g><title>2026-12-01: 0 new files</title><rect x="562" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-02: 0 new files</title><rect x="594" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-03: 0 new files</title><rect x="626" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-04: 0 new files</title><rect x="658" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-05: 3 new files</title><rect x="690" y="526" width="25" height="33" rx="4" fill="#91AE77"/></g>
+<g><title>2026-12-06: 0 new files</title><rect x="722" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<text x="722" y="577" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">06 Dec</text>
+<g><title>2026-12-07: 0 new files</title><rect x="754" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-08: 0 new files</title><rect x="786" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-09: 1 new files</title><rect x="818" y="526" width="25" height="33" rx="4" fill="#41644D"/></g>
+<g><title>2026-12-10: 0 new files</title><rect x="850" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-11: 0 new files</title><rect x="882" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
+<g><title>2026-12-12: 0 new files</title><rect x="914" y="526" width="25" height="33" rx="4" fill="#304238"/></g>
 <text x="50" y="605" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#A5B4A9">Less</text>
 <rect x="83" y="592" width="13" height="13" rx="2" fill="#304238"/>
 <rect x="101" y="592" width="13" height="13" rx="2" fill="#41644D"/>
