@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-11T15:51:02.701743+00:00",
+  "archiveUpdatedAt": "2026-12-11T17:49:25.655717+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -121,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-11T15:51:02.701715+00:00",
+    "updatedAt": "2026-12-11T17:49:25.655687+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -282,11 +282,53 @@
           "strings"
         ],
         "date": "2026-12-09"
+      },
+      {
+        "id": "443A",
+        "contestId": 443,
+        "index": "A",
+        "name": "Anton and Letters",
+        "rating": 800,
+        "tags": [
+          "constructive algorithms",
+          "implementation"
+        ],
+        "date": "2026-12-11"
+      },
+      {
+        "id": "339A",
+        "contestId": 339,
+        "index": "A",
+        "name": "Helpful Maths",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "implementation",
+          "sortings",
+          "strings"
+        ],
+        "date": "2026-12-11"
       }
     ],
-    "submissions": 32,
+    "submissions": 34,
     "truncated": false,
     "recent": [
+      {
+        "id": 401787993,
+        "contestId": 339,
+        "index": "A",
+        "name": "Helpful Maths",
+        "verdict": "OK",
+        "time": 1797009795
+      },
+      {
+        "id": 401785189,
+        "contestId": 443,
+        "index": "A",
+        "name": "Anton and Letters",
+        "verdict": "OK",
+        "time": 1797008506
+      },
       {
         "id": 401477174,
         "contestId": 236,
@@ -510,22 +552,6 @@
         "name": "Watermelon",
         "verdict": "OK",
         "time": 1785044737
-      },
-      {
-        "id": 384180885,
-        "contestId": 71,
-        "index": "A",
-        "name": "Way Too Long Words",
-        "verdict": "OK",
-        "time": 1784972090
-      },
-      {
-        "id": 384178428,
-        "contestId": 4,
-        "index": "A",
-        "name": "Watermelon",
-        "verdict": "OK",
-        "time": 1784970937
       }
     ]
   },
