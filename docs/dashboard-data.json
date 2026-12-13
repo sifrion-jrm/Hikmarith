@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-13T16:23:04.900640+00:00",
+  "archiveUpdatedAt": "2026-12-13T17:43:58.196465+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -121,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-13T16:23:04.900615+00:00",
+    "updatedAt": "2026-12-13T17:43:58.196440+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -321,11 +321,30 @@
           "two pointers"
         ],
         "date": "2026-12-12"
+      },
+      {
+        "id": "144A",
+        "contestId": 144,
+        "index": "A",
+        "name": "Arrival of the General",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-13"
       }
     ],
-    "submissions": 35,
+    "submissions": 36,
     "truncated": false,
     "recent": [
+      {
+        "id": 402022429,
+        "contestId": 144,
+        "index": "A",
+        "name": "Arrival of the General",
+        "verdict": "OK",
+        "time": 1797179883
+      },
       {
         "id": 401793609,
         "contestId": 381,
@@ -557,14 +576,6 @@
         "name": "Team",
         "verdict": "OK",
         "time": 1785046612
-      },
-      {
-        "id": 384287142,
-        "contestId": 71,
-        "index": "A",
-        "name": "Way Too Long Words",
-        "verdict": "OK",
-        "time": 1785046040
       }
     ]
   },
