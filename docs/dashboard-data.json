@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-14T07:18:30.513775+00:00",
+  "archiveUpdatedAt": "2026-12-14T10:08:29.591203+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -121,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-14T07:18:30.513749+00:00",
+    "updatedAt": "2026-12-14T10:08:29.591176+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -332,11 +332,85 @@
           "implementation"
         ],
         "date": "2026-12-13"
+      },
+      {
+        "id": "791A",
+        "contestId": 791,
+        "index": "A",
+        "name": "Bear and Big Brother",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-14"
+      },
+      {
+        "id": "281A",
+        "contestId": 281,
+        "index": "A",
+        "name": "Word Capitalization",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-14"
+      },
+      {
+        "id": "617A",
+        "contestId": 617,
+        "index": "A",
+        "name": "Elephant",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "date": "2026-12-14"
       }
     ],
-    "submissions": 36,
+    "submissions": 41,
     "truncated": false,
     "recent": [
+      {
+        "id": 402086324,
+        "contestId": 617,
+        "index": "A",
+        "name": "Elephant",
+        "verdict": "OK",
+        "time": 1797240523
+      },
+      {
+        "id": 402083250,
+        "contestId": 281,
+        "index": "A",
+        "name": "Word Capitalization",
+        "verdict": "OK",
+        "time": 1797238476
+      },
+      {
+        "id": 402083005,
+        "contestId": 791,
+        "index": "A",
+        "name": "Bear and Big Brother",
+        "verdict": "OK",
+        "time": 1797238313
+      },
+      {
+        "id": 402082899,
+        "contestId": 791,
+        "index": "A",
+        "name": "Bear and Big Brother",
+        "verdict": "OK",
+        "time": 1797238227
+      },
+      {
+        "id": 402081205,
+        "contestId": 443,
+        "index": "A",
+        "name": "Anton and Letters",
+        "verdict": "OK",
+        "time": 1797237058
+      },
       {
         "id": 402022429,
         "contestId": 144,
@@ -536,46 +610,6 @@
         "name": "Beautiful Matrix",
         "verdict": "OK",
         "time": 1785051974
-      },
-      {
-        "id": 384292734,
-        "contestId": 158,
-        "index": "A",
-        "name": "Next Round",
-        "verdict": "OK",
-        "time": 1785048837
-      },
-      {
-        "id": 384290917,
-        "contestId": 50,
-        "index": "A",
-        "name": "Domino piling",
-        "verdict": "OK",
-        "time": 1785047941
-      },
-      {
-        "id": 384290462,
-        "contestId": 158,
-        "index": "A",
-        "name": "Next Round",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785047732
-      },
-      {
-        "id": 384289676,
-        "contestId": 282,
-        "index": "A",
-        "name": "Bit++",
-        "verdict": "OK",
-        "time": 1785047351
-      },
-      {
-        "id": 384288171,
-        "contestId": 231,
-        "index": "A",
-        "name": "Team",
-        "verdict": "OK",
-        "time": 1785046612
       }
     ]
   },
