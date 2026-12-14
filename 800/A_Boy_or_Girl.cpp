@@ -14,7 +14,7 @@ int main() {
     }
     sort(v.begin(), v.end());
     v.erase(unique(v.begin(),v.end()),v.end());
-    if (v.size() % 2 == 0) {
+    if (v.size() % 2 == 0) {GPUIz
         cout << "CHAT WITH HER!" << endl;
     }
     else {
