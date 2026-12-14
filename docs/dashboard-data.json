@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-14T10:08:29.591203+00:00",
+  "archiveUpdatedAt": "2026-12-14T12:06:56.464748+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -121,7 +121,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-14T10:08:29.591176+00:00",
+    "updatedAt": "2026-12-14T12:06:56.464723+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -366,11 +366,46 @@
           "math"
         ],
         "date": "2026-12-14"
+      },
+      {
+        "id": "266A",
+        "contestId": 266,
+        "index": "A",
+        "name": "Stones on the Table",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-14"
       }
     ],
-    "submissions": 41,
+    "submissions": 44,
     "truncated": false,
     "recent": [
+      {
+        "id": 402095230,
+        "contestId": 266,
+        "index": "A",
+        "name": "Stones on the Table",
+        "verdict": "OK",
+        "time": 1797245972
+      },
+      {
+        "id": 402092382,
+        "contestId": 281,
+        "index": "A",
+        "name": "Word Capitalization",
+        "verdict": "OK",
+        "time": 1797244400
+      },
+      {
+        "id": 402092023,
+        "contestId": 617,
+        "index": "A",
+        "name": "Elephant",
+        "verdict": "OK",
+        "time": 1797244226
+      },
       {
         "id": 402086324,
         "contestId": 617,
@@ -586,30 +621,6 @@
         "name": "Threshold Movement",
         "verdict": "WRONG_ANSWER",
         "time": 1785083266
-      },
-      {
-        "id": 384413372,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785083104
-      },
-      {
-        "id": 384412914,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785083018
-      },
-      {
-        "id": 384299136,
-        "contestId": 263,
-        "index": "A",
-        "name": "Beautiful Matrix",
-        "verdict": "OK",
-        "time": 1785051974
       }
     ]
   },
