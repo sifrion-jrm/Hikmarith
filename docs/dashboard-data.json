@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-14T20:59:42.813476+00:00",
+  "archiveUpdatedAt": "2026-12-14T22:29:44.645987+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-14T20:59:42.813449+00:00",
+    "updatedAt": "2026-12-14T22:29:44.645955+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -602,17 +602,68 @@
           "constructive algorithms"
         ],
         "date": "2026-12-14"
+      },
+      {
+        "id": "734A",
+        "contestId": 734,
+        "index": "A",
+        "name": "Anton and Danik",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-15"
+      },
+      {
+        "id": "41A",
+        "contestId": 41,
+        "index": "A",
+        "name": "Translation",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-15"
+      },
+      {
+        "id": "677A",
+        "contestId": 677,
+        "index": "A",
+        "name": "Vanya and Fence",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-15"
       }
     ],
-    "submissions": 52,
+    "submissions": 54,
     "truncated": false,
     "recent": [
+      {
+        "id": 402207518,
+        "contestId": 677,
+        "index": "A",
+        "name": "Vanya and Fence",
+        "verdict": "OK",
+        "time": 1797282349
+      },
+      {
+        "id": 402207296,
+        "contestId": 41,
+        "index": "A",
+        "name": "Translation",
+        "verdict": "OK",
+        "time": 1797282112
+      },
       {
         "id": 402207188,
         "contestId": 734,
         "index": "A",
         "name": "Anton and Danik",
-        "verdict": "TESTING",
+        "verdict": "OK",
         "time": 1797281978
       },
       {
@@ -830,22 +881,6 @@
         "name": "Team",
         "verdict": "OK",
         "time": 1795536392
-      },
-      {
-        "id": 399711688,
-        "contestId": 71,
-        "index": "A",
-        "name": "Way Too Long Words",
-        "verdict": "OK",
-        "time": 1795530614
-      },
-      {
-        "id": 399709476,
-        "contestId": 4,
-        "index": "A",
-        "name": "Watermelon",
-        "verdict": "OK",
-        "time": 1795529360
       }
     ]
   },
