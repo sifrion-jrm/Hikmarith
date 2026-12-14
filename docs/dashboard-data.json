@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-14T12:06:56.464748+00:00",
+  "archiveUpdatedAt": "2026-12-14T12:52:10.431050+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -29,6 +29,19 @@
       "date": "2026-12-05"
     },
     {
+      "path": "800/A_Word.cpp",
+      "rating": 800,
+      "name": "Word",
+      "id": "59A",
+      "contestId": 59,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-14"
+    },
+    {
       "path": "800/A_Way_Too_Long_Words.cpp",
       "rating": 800,
       "name": "Way Too Long Words",
@@ -39,6 +52,18 @@
         "strings"
       ],
       "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Nearly_Lucky_Number.cpp",
+      "rating": 800,
+      "name": "Nearly Lucky Number",
+      "id": "110A",
+      "contestId": 110,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
     },
     {
       "path": "800/A_Petya_and_Strings.cpp",
@@ -52,6 +77,18 @@
         "strings"
       ],
       "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Arrival_of_the_General.cpp",
+      "rating": 800,
+      "name": "Arrival of the General",
+      "id": "144A",
+      "contestId": 144,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
     },
     {
       "path": "800/A_Next_Round.cpp",
@@ -94,6 +131,31 @@
       "date": "2026-12-09"
     },
     {
+      "path": "800/A_Stones_on_the_Table.cpp",
+      "rating": 800,
+      "name": "Stones on the Table",
+      "id": "266A",
+      "contestId": 266,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Word_Capitalization.cpp",
+      "rating": 800,
+      "name": "Word Capitalization",
+      "id": "281A",
+      "contestId": 281,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-14"
+    },
+    {
       "path": "800/A_Bit.cpp",
       "rating": 800,
       "name": "Bit++",
@@ -104,6 +166,98 @@
         "implementation"
       ],
       "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Helpful_Maths.cpp",
+      "rating": 800,
+      "name": "Helpful Maths",
+      "id": "339A",
+      "contestId": 339,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings",
+        "strings"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Sereja_and_Dima.cpp",
+      "rating": 800,
+      "name": "Sereja and Dima",
+      "id": "381A",
+      "contestId": 381,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Anton_and_Letters.cpp",
+      "rating": 800,
+      "name": "Anton and Letters",
+      "id": "443A",
+      "contestId": 443,
+      "index": "A",
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Soldier_and_Bananas.cpp",
+      "rating": 800,
+      "name": "Soldier and Bananas",
+      "id": "546A",
+      "contestId": 546,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Elephant.cpp",
+      "rating": 800,
+      "name": "Elephant",
+      "id": "617A",
+      "contestId": 617,
+      "index": "A",
+      "tags": [
+        "math"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Bear_and_Big_Brother.cpp",
+      "rating": 800,
+      "name": "Bear and Big Brother",
+      "id": "791A",
+      "contestId": 791,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Wrong_Subtraction.cpp",
+      "rating": 800,
+      "name": "Wrong Subtraction",
+      "id": "977A",
+      "contestId": 977,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
     }
   ],
   "config": {
@@ -121,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-14T12:06:56.464723+00:00",
+    "updatedAt": "2026-12-14T12:52:10.430999+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -377,11 +531,98 @@
           "implementation"
         ],
         "date": "2026-12-14"
+      },
+      {
+        "id": "546A",
+        "contestId": 546,
+        "index": "A",
+        "name": "Soldier and Bananas",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "math"
+        ],
+        "date": "2026-12-14"
+      },
+      {
+        "id": "59A",
+        "contestId": 59,
+        "index": "A",
+        "name": "Word",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-14"
+      },
+      {
+        "id": "977A",
+        "contestId": 977,
+        "index": "A",
+        "name": "Wrong Subtraction",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-14"
+      },
+      {
+        "id": "110A",
+        "contestId": 110,
+        "index": "A",
+        "name": "Nearly Lucky Number",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-14"
       }
     ],
-    "submissions": 44,
+    "submissions": 49,
     "truncated": false,
     "recent": [
+      {
+        "id": 402106626,
+        "contestId": 110,
+        "index": "A",
+        "name": "Nearly Lucky Number",
+        "verdict": "OK",
+        "time": 1797252526
+      },
+      {
+        "id": 402104338,
+        "contestId": 977,
+        "index": "A",
+        "name": "Wrong Subtraction",
+        "verdict": "OK",
+        "time": 1797251265
+      },
+      {
+        "id": 402103463,
+        "contestId": 59,
+        "index": "A",
+        "name": "Word",
+        "verdict": "OK",
+        "time": 1797250780
+      },
+      {
+        "id": 402102660,
+        "contestId": 546,
+        "index": "A",
+        "name": "Soldier and Bananas",
+        "verdict": "OK",
+        "time": 1797250342
+      },
+      {
+        "id": 402102228,
+        "contestId": 546,
+        "index": "A",
+        "name": "Soldier and Bananas",
+        "verdict": "WRONG_ANSWER",
+        "time": 1797250093
+      },
       {
         "id": 402095230,
         "contestId": 266,
@@ -581,46 +822,6 @@
         "name": "Rank Subsequence",
         "verdict": "OK",
         "time": 1785084484
-      },
-      {
-        "id": 384419416,
-        "contestId": 2250,
-        "index": "B",
-        "name": "String Construction",
-        "verdict": "OK",
-        "time": 1785084377
-      },
-      {
-        "id": 384415209,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "OK",
-        "time": 1785083457
-      },
-      {
-        "id": 384414652,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785083351
-      },
-      {
-        "id": 384414542,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785083329
-      },
-      {
-        "id": 384414225,
-        "contestId": 2250,
-        "index": "A",
-        "name": "Threshold Movement",
-        "verdict": "WRONG_ANSWER",
-        "time": 1785083266
       }
     ]
   },

@@ -25,11 +25,11 @@ Search and filter problems, compare archived files with accepted Codeforces prob
 ## The archive
 
 <!-- ARCHIVE:START -->
-**8 archived files** · **8 matched problems** · **6 topics** · **0/10 files this week**
+**20 archived files** · **20 matched problems** · **9 topics** · **12/10 files this week**
 
 | Rating | Archived | Practice target | Browse |
 | :--- | ---: | :--- | :--- |
-| 800 | 8 | `█░░░░░░░░░` 8/50 | [800/](800/) |
+| 800 | 20 | `████░░░░░░` 20/50 | [800/](800/) |
 | 900 | 0 | `░░░░░░░░░░` 0/50 | — |
 | 1000 | 0 | `░░░░░░░░░░` 0/50 | — |
 | 1100 | 0 | `░░░░░░░░░░` 0/50 | — |

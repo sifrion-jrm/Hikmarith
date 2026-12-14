@@ -1,4 +1,32 @@
 {
+  "800/A_Anton_and_Letters.cpp": {
+    "contestId": 443,
+    "index": "A",
+    "name": "Anton and Letters",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "implementation"
+    ]
+  },
+  "800/A_Arrival_of_the_General.cpp": {
+    "contestId": 144,
+    "index": "A",
+    "name": "Arrival of the General",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
+  "800/A_Bear_and_Big_Brother.cpp": {
+    "contestId": 791,
+    "index": "A",
+    "name": "Bear and Big Brother",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
   "800/A_Bit.cpp": {
     "contestId": 282,
     "index": "A",
@@ -29,6 +57,36 @@
       "math"
     ]
   },
+  "800/A_Elephant.cpp": {
+    "contestId": 617,
+    "index": "A",
+    "name": "Elephant",
+    "rating": 800,
+    "tags": [
+      "math"
+    ]
+  },
+  "800/A_Helpful_Maths.cpp": {
+    "contestId": 339,
+    "index": "A",
+    "name": "Helpful Maths",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "sortings",
+      "strings"
+    ]
+  },
+  "800/A_Nearly_Lucky_Number.cpp": {
+    "contestId": 110,
+    "index": "A",
+    "name": "Nearly Lucky Number",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
   "800/A_Next_Round.cpp": {
     "contestId": 158,
     "index": "A",
@@ -47,6 +105,37 @@
     "tags": [
       "implementation",
       "strings"
+    ]
+  },
+  "800/A_Sereja_and_Dima.cpp": {
+    "contestId": 381,
+    "index": "A",
+    "name": "Sereja and Dima",
+    "rating": 800,
+    "tags": [
+      "greedy",
+      "implementation",
+      "two pointers"
+    ]
+  },
+  "800/A_Soldier_and_Bananas.cpp": {
+    "contestId": 546,
+    "index": "A",
+    "name": "Soldier and Bananas",
+    "rating": 800,
+    "tags": [
+      "brute force",
+      "implementation",
+      "math"
+    ]
+  },
+  "800/A_Stones_on_the_Table.cpp": {
+    "contestId": 266,
+    "index": "A",
+    "name": "Stones on the Table",
+    "rating": 800,
+    "tags": [
+      "implementation"
     ]
   },
   "800/A_Team.cpp": {
@@ -76,6 +165,35 @@
     "rating": 800,
     "tags": [
       "strings"
+    ]
+  },
+  "800/A_Word.cpp": {
+    "contestId": 59,
+    "index": "A",
+    "name": "Word",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ]
+  },
+  "800/A_Word_Capitalization.cpp": {
+    "contestId": 281,
+    "index": "A",
+    "name": "Word Capitalization",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ]
+  },
+  "800/A_Wrong_Subtraction.cpp": {
+    "contestId": 977,
+    "index": "A",
+    "name": "Wrong Subtraction",
+    "rating": 800,
+    "tags": [
+      "implementation"
     ]
   }
 }
