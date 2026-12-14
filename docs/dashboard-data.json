@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-14T19:42:57.173003+00:00",
+  "archiveUpdatedAt": "2026-12-14T20:59:42.813476+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-14T19:42:57.172972+00:00",
+    "updatedAt": "2026-12-14T20:59:42.813449+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -604,9 +604,17 @@
         "date": "2026-12-14"
       }
     ],
-    "submissions": 51,
+    "submissions": 52,
     "truncated": false,
     "recent": [
+      {
+        "id": 402207188,
+        "contestId": 734,
+        "index": "A",
+        "name": "Anton and Danik",
+        "verdict": "TESTING",
+        "time": 1797281978
+      },
       {
         "id": 402181230,
         "contestId": 2293,
@@ -838,14 +846,6 @@
         "name": "Watermelon",
         "verdict": "OK",
         "time": 1795529360
-      },
-      {
-        "id": 398059136,
-        "contestId": 4,
-        "index": "A",
-        "name": "Watermelon",
-        "verdict": "OK",
-        "time": 1794329709
       }
     ]
   },
