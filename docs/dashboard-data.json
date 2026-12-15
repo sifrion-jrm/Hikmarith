@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-15T20:36:20.456858+00:00",
+  "archiveUpdatedAt": "2026-12-15T21:52:43.744039+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-15T20:36:20.456824+00:00",
+    "updatedAt": "2026-12-15T21:52:43.744004+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -684,6 +684,7 @@
         "name": "Cut by GCD",
         "rating": null,
         "tags": [
+          "math",
           "number theory"
         ],
         "date": "2026-12-15"
@@ -709,11 +710,30 @@
           "implementation"
         ],
         "date": "2026-12-15"
+      },
+      {
+        "id": "136A",
+        "contestId": 136,
+        "index": "A",
+        "name": "Presents",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-16"
       }
     ],
-    "submissions": 59,
+    "submissions": 60,
     "truncated": false,
     "recent": [
+      {
+        "id": 402386892,
+        "contestId": 136,
+        "index": "A",
+        "name": "Presents",
+        "verdict": "OK",
+        "time": 1797371102
+      },
       {
         "id": 402364206,
         "contestId": 116,
@@ -945,14 +965,6 @@
         "name": "Domino piling",
         "verdict": "OK",
         "time": 1796795500
-      },
-      {
-        "id": 400933038,
-        "contestId": 112,
-        "index": "A",
-        "name": "Petya and Strings",
-        "verdict": "OK",
-        "time": 1796463791
       }
     ]
   },
