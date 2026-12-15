@@ -24,7 +24,42 @@ function options(id,values,label){const select=$(id),old=select.value;select.rep
 function renderFilters(){const a=list(mode);options('ratingFilter',[...new Set(a.map(p=>p.rating??'Unrated'))].sort((a,b)=>(Number(a)||99999)-(Number(b)||99999)),'All ratings');options('tagFilter',[...new Set(a.flatMap(p=>p.tags))].sort(),'All topics')}
 function renderRows(){const q=$('search').value.toLowerCase(),r=$('ratingFilter').value,t=$('tagFilter').value,sort=$('sort').value;filtered=list(mode).filter(p=>(!q||[p.name,p.id,p.path,...p.tags].join(' ').toLowerCase().includes(q))&&(!r||String(p.rating??'Unrated')===r)&&(!t||p.tags.includes(t)));const cmp={id:(a,b)=>(a.contestId??Infinity)-(b.contestId??Infinity)||String(a.index||'').localeCompare(String(b.index||''))||a.name.localeCompare(b.name),recent:(a,b)=>(b.date||'').localeCompare(a.date||''),rating:(a,b)=>(a.rating??Infinity)-(b.rating??Infinity),name:(a,b)=>a.name.localeCompare(b.name)};filtered.sort(cmp[sort]);page=Math.min(page,Math.max(0,Math.ceil(filtered.length/size)-1));$('results').textContent=filtered.length+' matching '+(mode==='archive'?'source files':'accepted problems');$('rows').replaceChildren();for(const [i,p] of filtered.slice(page*size,(page+1)*size).entries()){const tr=element('tr'),links=element('td');if(problemURL(p))links.append(link('Problem ↗',problemURL(p)));if(sourceURL(p))links.append(link('C++ ↗',sourceURL(p)));tr.append(element('td',page*size+i+1),element('td',p.name+(p.id?' · '+p.id:'')),element('td',p.rating??'Unrated'),element('td',p.tags.join(', ')||'—'),element('td',p.date||'—'),links);$('rows').append(tr)}$('page').textContent=(page+1)+' / '+Math.max(1,Math.ceil(filtered.length/size));$('prev').disabled=page===0;$('next').disabled=(page+1)*size>=filtered.length}
 function render(){const c=cf();$('status').textContent='Archive: '+(data.archiveUpdatedAt?new Date(data.archiveUpdatedAt).toLocaleString():'initial snapshot')+' · Codeforces: '+(c?new Date(c.updatedAt).toLocaleString():'pending')+(data.cfError?' · '+data.cfError:'')+(c?.truncated?' · Submission history capped at 10,000.':'');renderMetrics();renderRatings();renderCalendar();renderContest();renderSubmissions();renderFilters();renderTopics();renderRows()}
-async function load(){if(loading)return;loading=true;$('refresh').disabled=true;try{let res,fallback=false;try{res=await fetch(raw+'?t='+Date.now(),{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status)}catch(err){fallback=true;res=await fetch('dashboard-data.json',{cache:'no-store'});if(!res.ok)throw err}const next=await res.json();if(next.version!==1||!Array.isArray(next.archive)||!next.config)throw Error('Invalid snapshot');data=next;render();if(fallback)$('status').textContent+=' · Using bundled fallback snapshot (may be stale).'}catch(e){$('status').textContent='Unable to load latest snapshot. '+(data?'Keeping previously loaded data.':'Try again shortly.')}finally{loading=false;$('refresh').disabled=false}}
+const snapshotKey='hikmarith-dashboard-snapshot-v1';
+const apiBranch='https://api.github.com/repos/sifrion-jrm/Hikmarith/branches/dashboard-data';
+const rawBase='https://raw.githubusercontent.com/sifrion-jrm/Hikmarith/';
+function validSnapshot(s){return s?.version===1&&Array.isArray(s.archive)&&s.config&&Number.isFinite(Date.parse(s.archiveUpdatedAt))}
+function freshness(s){return Date.parse(s?.archiveUpdatedAt)||0}
+async function getJSON(url){const res=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('HTTP '+res.status);return res.json()}
+async function load(){
+  if(loading)return;
+  loading=true;$('refresh').disabled=true;
+  try{
+    let best=data,source='previously loaded data',verified=false;
+    function consider(candidate,label){
+      if(!validSnapshot(candidate))return;
+      if(!best||freshness(candidate)>=freshness(best)){best=candidate;source=label;}
+    }
+    try{const saved=JSON.parse(localStorage.getItem(snapshotKey)||'null');if(!best)consider(saved,'saved browser snapshot')}catch(e){}
+    // Resolve the current branch to an immutable commit, bypassing stale branch CDN content.
+    try{
+      const branch=await getJSON(apiBranch+'?t='+Date.now());
+      const sha=branch?.commit?.sha;
+      if(!/^[0-9a-f]{40}$/i.test(sha||''))throw Error('Invalid branch SHA');
+      const latest=await getJSON(rawBase+sha+'/docs/dashboard-data.json');
+      if(!validSnapshot(latest))throw Error('Invalid snapshot');
+      consider(latest,'verified GitHub data');verified=freshness(latest)===freshness(best);
+    }catch(e){
+      try{consider(await getJSON(raw+'?t='+Date.now()),'branch snapshot')}catch(e){}
+    }
+    if(!best){try{consider(await getJSON('dashboard-data.json?t='+Date.now()),'bundled fallback')}catch(e){}}
+    if(!best)throw Error('No valid snapshot');
+    data=best;try{localStorage.setItem(snapshotKey,JSON.stringify(data))}catch(e){}
+    render();
+    const age=Math.max(0,Math.floor((Date.now()-freshness(data))/60000));
+    $('status').textContent+=' · '+source+' · '+age+' min old'+(!verified?' · Latest branch verification unavailable; displayed counts may lag.':'')+(age>60?' · Snapshot delayed; check GitHub Actions.':'');
+  }catch(e){$('status').textContent='Unable to load dashboard snapshot. '+(data?'Keeping previously loaded data.':'Try Refresh data again.')}
+  finally{loading=false;$('refresh').disabled=false}
+}
 for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('active',x===b));page=0;renderFilters();renderTopics();renderRows()};
 for(const b of document.querySelectorAll('[data-activity]'))b.onclick=()=>{activity=b.dataset.activity;document.querySelectorAll('[data-activity]').forEach(x=>x.classList.toggle('active',x===b));renderCalendar()};
 for(const id of ['search','ratingFilter','tagFilter','sort'])$(id).addEventListener(id==='search'?'input':'change',()=>{page=0;renderRows()});
