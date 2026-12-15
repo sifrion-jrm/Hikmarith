@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-15T05:59:19.789359+00:00",
+  "archiveUpdatedAt": "2026-12-15T08:17:17.600107+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-15T05:59:19.789330+00:00",
+    "updatedAt": "2026-12-15T08:17:17.600075+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -580,30 +580,6 @@
         "date": "2026-12-14"
       },
       {
-        "id": "2293A",
-        "contestId": 2293,
-        "index": "A",
-        "name": "Sticky Key",
-        "rating": null,
-        "tags": [
-          "implementation",
-          "strings"
-        ],
-        "date": "2026-12-14"
-      },
-      {
-        "id": "2293B",
-        "contestId": 2293,
-        "index": "B",
-        "name": "Divisibility and XOR",
-        "rating": null,
-        "tags": [
-          "bitmasks",
-          "constructive algorithms"
-        ],
-        "date": "2026-12-14"
-      },
-      {
         "id": "734A",
         "contestId": 734,
         "index": "A",
@@ -671,7 +647,7 @@
         "contestId": 2293,
         "index": "B",
         "name": "Divisibility and XOR",
-        "verdict": "OK",
+        "verdict": "TESTING",
         "time": 1797265977
       },
       {
@@ -679,7 +655,7 @@
         "contestId": 2293,
         "index": "A",
         "name": "Sticky Key",
-        "verdict": "OK",
+        "verdict": "TESTING",
         "time": 1797264515
       },
       {
