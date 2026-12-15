@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-15T18:57:15.815612+00:00",
+  "archiveUpdatedAt": "2026-12-15T20:36:20.456858+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,11 +275,11 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-15T18:57:15.815574+00:00",
+    "updatedAt": "2026-12-15T20:36:20.456824+00:00",
     "profile": {
       "handle": "EtherealMashfe",
-      "rating": 465,
-      "maxRating": 465,
+      "rating": 909,
+      "maxRating": 909,
       "rank": "newbie",
       "maxRank": "newbie"
     },
@@ -291,6 +291,22 @@
         "oldRating": 0,
         "newRating": 465,
         "rank": 5050
+      },
+      {
+        "contestId": 2293,
+        "contestName": "Educational Codeforces Round 197 (Rated for Div. 2)",
+        "ratingUpdateTimeSeconds": 1797266100,
+        "oldRating": 465,
+        "newRating": 722,
+        "rank": 7228
+      },
+      {
+        "contestId": 2297,
+        "contestName": "Codeforces Round 1141 (Div. 2)",
+        "ratingUpdateTimeSeconds": 1797352500,
+        "oldRating": 722,
+        "newRating": 909,
+        "rank": 6378
       }
     ],
     "solved": [
