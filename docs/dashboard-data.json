@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-15T10:25:24.342702+00:00",
+  "archiveUpdatedAt": "2026-12-15T12:11:10.740080+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -275,7 +275,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-15T10:25:24.342674+00:00",
+    "updatedAt": "2026-12-15T12:11:10.740045+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 465,
@@ -599,7 +599,8 @@
         "rating": null,
         "tags": [
           "bitmasks",
-          "constructive algorithms"
+          "constructive algorithms",
+          "math"
         ],
         "date": "2026-12-14"
       },
