@@ -1,4 +1,14 @@
 {
+  "800/A_Anton_and_Danik.cpp": {
+    "contestId": 734,
+    "index": "A",
+    "name": "Anton and Danik",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ]
+  },
   "800/A_Anton_and_Letters.cpp": {
     "contestId": 443,
     "index": "A",
@@ -27,6 +37,15 @@
       "implementation"
     ]
   },
+  "800/A_Beautiful_Year.cpp": {
+    "contestId": 271,
+    "index": "A",
+    "name": "Beautiful Year",
+    "rating": 800,
+    "tags": [
+      "brute force"
+    ]
+  },
   "800/A_Bit.cpp": {
     "contestId": 282,
     "index": "A",
@@ -45,6 +64,16 @@
       "brute force",
       "implementation",
       "strings"
+    ]
+  },
+  "800/A_Calculating_Function.cpp": {
+    "contestId": 486,
+    "index": "A",
+    "name": "Calculating Function",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
     ]
   },
   "800/A_Domino_piling.cpp": {
@@ -66,6 +95,15 @@
       "math"
     ]
   },
+  "800/A_George_and_Accommodation.cpp": {
+    "contestId": 467,
+    "index": "A",
+    "name": "George and Accommodation",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
   "800/A_Helpful_Maths.cpp": {
     "contestId": 339,
     "index": "A",
@@ -76,6 +114,24 @@
       "implementation",
       "sortings",
       "strings"
+    ]
+  },
+  "800/A_In_Search_of_an_Easy_Problem.cpp": {
+    "contestId": 1030,
+    "index": "A",
+    "name": "In Search of an Easy Problem",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
+  "800/A_Magnets.cpp": {
+    "contestId": 344,
+    "index": "A",
+    "name": "Magnets",
+    "rating": 800,
+    "tags": [
+      "implementation"
     ]
   },
   "800/A_Nearly_Lucky_Number.cpp": {
@@ -105,6 +161,15 @@
     "tags": [
       "implementation",
       "strings"
+    ]
+  },
+  "800/A_Presents.cpp": {
+    "contestId": 136,
+    "index": "A",
+    "name": "Presents",
+    "rating": 800,
+    "tags": [
+      "implementation"
     ]
   },
   "800/A_Sereja_and_Dima.cpp": {
@@ -146,6 +211,34 @@
     "tags": [
       "brute force",
       "greedy"
+    ]
+  },
+  "800/A_Tram.cpp": {
+    "contestId": 116,
+    "index": "A",
+    "name": "Tram",
+    "rating": 800,
+    "tags": [
+      "implementation"
+    ]
+  },
+  "800/A_Translation.cpp": {
+    "contestId": 41,
+    "index": "A",
+    "name": "Translation",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "strings"
+    ]
+  },
+  "800/A_Vanya_and_Fence.cpp": {
+    "contestId": 677,
+    "index": "A",
+    "name": "Vanya and Fence",
+    "rating": 800,
+    "tags": [
+      "implementation"
     ]
   },
   "800/A_Watermelon.cpp": {
@@ -194,6 +287,28 @@
     "rating": 800,
     "tags": [
       "implementation"
+    ]
+  },
+  "800/B_Drinks.cpp": {
+    "contestId": 200,
+    "index": "B",
+    "name": "Drinks",
+    "rating": 800,
+    "tags": [
+      "implementation",
+      "math"
+    ]
+  },
+  "800/B_Queue_at_the_School.cpp": {
+    "contestId": 266,
+    "index": "B",
+    "name": "Queue at the School",
+    "rating": 800,
+    "tags": [
+      "constructive algorithms",
+      "graph matchings",
+      "implementation",
+      "shortest paths"
     ]
   }
 }

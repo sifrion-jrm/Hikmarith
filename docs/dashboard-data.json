@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-15T21:52:43.744039+00:00",
+  "archiveUpdatedAt": "2026-12-15T22:39:21.499425+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -14,6 +14,19 @@
         "math"
       ],
       "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Translation.cpp",
+      "rating": 800,
+      "name": "Translation",
+      "id": "41A",
+      "contestId": 41,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-16"
     },
     {
       "path": "800/A_Domino_piling.cpp",
@@ -79,6 +92,30 @@
       "date": "2026-12-05"
     },
     {
+      "path": "800/A_Tram.cpp",
+      "rating": 800,
+      "name": "Tram",
+      "id": "116A",
+      "contestId": 116,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Presents.cpp",
+      "rating": 800,
+      "name": "Presents",
+      "id": "136A",
+      "contestId": 136,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "path": "800/A_Arrival_of_the_General.cpp",
       "rating": 800,
       "name": "Arrival of the General",
@@ -102,6 +139,19 @@
         "implementation"
       ],
       "date": "2026-12-05"
+    },
+    {
+      "path": "800/B_Drinks.cpp",
+      "rating": 800,
+      "name": "Drinks",
+      "id": "200B",
+      "contestId": 200,
+      "index": "B",
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "date": "2026-12-16"
     },
     {
       "path": "800/A_Team.cpp",
@@ -141,6 +191,33 @@
         "implementation"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "path": "800/B_Queue_at_the_School.cpp",
+      "rating": 800,
+      "name": "Queue at the School",
+      "id": "266B",
+      "contestId": 266,
+      "index": "B",
+      "tags": [
+        "constructive algorithms",
+        "graph matchings",
+        "implementation",
+        "shortest paths"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Beautiful_Year.cpp",
+      "rating": 800,
+      "name": "Beautiful Year",
+      "id": "271A",
+      "contestId": 271,
+      "index": "A",
+      "tags": [
+        "brute force"
+      ],
+      "date": "2026-12-16"
     },
     {
       "path": "800/A_Word_Capitalization.cpp",
@@ -183,6 +260,18 @@
       "date": "2026-12-14"
     },
     {
+      "path": "800/A_Magnets.cpp",
+      "rating": 800,
+      "name": "Magnets",
+      "id": "344A",
+      "contestId": 344,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "path": "800/A_Sereja_and_Dima.cpp",
       "rating": 800,
       "name": "Sereja and Dima",
@@ -208,6 +297,31 @@
         "implementation"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_George_and_Accommodation.cpp",
+      "rating": 800,
+      "name": "George and Accommodation",
+      "id": "467A",
+      "contestId": 467,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Calculating_Function.cpp",
+      "rating": 800,
+      "name": "Calculating Function",
+      "id": "486A",
+      "contestId": 486,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "date": "2026-12-16"
     },
     {
       "path": "800/A_Soldier_and_Bananas.cpp",
@@ -236,6 +350,31 @@
       "date": "2026-12-14"
     },
     {
+      "path": "800/A_Vanya_and_Fence.cpp",
+      "rating": 800,
+      "name": "Vanya and Fence",
+      "id": "677A",
+      "contestId": 677,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Anton_and_Danik.cpp",
+      "rating": 800,
+      "name": "Anton and Danik",
+      "id": "734A",
+      "contestId": 734,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "path": "800/A_Bear_and_Big_Brother.cpp",
       "rating": 800,
       "name": "Bear and Big Brother",
@@ -258,6 +397,18 @@
         "implementation"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_In_Search_of_an_Easy_Problem.cpp",
+      "rating": 800,
+      "name": "In Search of an Easy Problem",
+      "id": "1030A",
+      "contestId": 1030,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
     }
   ],
   "config": {
@@ -275,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-15T21:52:43.744004+00:00",
+    "updatedAt": "2026-12-15T22:39:21.499386+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -721,11 +872,119 @@
           "implementation"
         ],
         "date": "2026-12-16"
+      },
+      {
+        "id": "266B",
+        "contestId": 266,
+        "index": "B",
+        "name": "Queue at the School",
+        "rating": 800,
+        "tags": [
+          "constructive algorithms",
+          "graph matchings",
+          "implementation",
+          "shortest paths"
+        ],
+        "date": "2026-12-16"
+      },
+      {
+        "id": "467A",
+        "contestId": 467,
+        "index": "A",
+        "name": "George and Accommodation",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-16"
+      },
+      {
+        "id": "486A",
+        "contestId": 486,
+        "index": "A",
+        "name": "Calculating Function",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "date": "2026-12-16"
+      },
+      {
+        "id": "200B",
+        "contestId": 200,
+        "index": "B",
+        "name": "Drinks",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "date": "2026-12-16"
+      },
+      {
+        "id": "344A",
+        "contestId": 344,
+        "index": "A",
+        "name": "Magnets",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-16"
       }
     ],
-    "submissions": 60,
+    "submissions": 66,
     "truncated": false,
     "recent": [
+      {
+        "id": 402389971,
+        "contestId": 344,
+        "index": "A",
+        "name": "Magnets",
+        "verdict": "OK",
+        "time": 1797374249
+      },
+      {
+        "id": 402389942,
+        "contestId": 200,
+        "index": "B",
+        "name": "Drinks",
+        "verdict": "OK",
+        "time": 1797374207
+      },
+      {
+        "id": 402388379,
+        "contestId": 486,
+        "index": "A",
+        "name": "Calculating Function",
+        "verdict": "OK",
+        "time": 1797372953
+      },
+      {
+        "id": 402388101,
+        "contestId": 467,
+        "index": "A",
+        "name": "George and Accommodation",
+        "verdict": "OK",
+        "time": 1797372589
+      },
+      {
+        "id": 402387974,
+        "contestId": 486,
+        "index": "A",
+        "name": "Calculating Function",
+        "verdict": "TIME_LIMIT_EXCEEDED",
+        "time": 1797372427
+      },
+      {
+        "id": 402387788,
+        "contestId": 266,
+        "index": "B",
+        "name": "Queue at the School",
+        "verdict": "OK",
+        "time": 1797372190
+      },
       {
         "id": 402386892,
         "contestId": 136,
@@ -917,54 +1176,6 @@
         "name": "Anton and Letters",
         "verdict": "OK",
         "time": 1797237058
-      },
-      {
-        "id": 402022429,
-        "contestId": 144,
-        "index": "A",
-        "name": "Arrival of the General",
-        "verdict": "OK",
-        "time": 1797179883
-      },
-      {
-        "id": 401793609,
-        "contestId": 381,
-        "index": "A",
-        "name": "Sereja and Dima",
-        "verdict": "OK",
-        "time": 1797012865
-      },
-      {
-        "id": 401787993,
-        "contestId": 339,
-        "index": "A",
-        "name": "Helpful Maths",
-        "verdict": "OK",
-        "time": 1797009795
-      },
-      {
-        "id": 401785189,
-        "contestId": 443,
-        "index": "A",
-        "name": "Anton and Letters",
-        "verdict": "OK",
-        "time": 1797008506
-      },
-      {
-        "id": 401477174,
-        "contestId": 236,
-        "index": "A",
-        "name": "Boy or Girl",
-        "verdict": "OK",
-        "time": 1796834191
-      },
-      {
-        "id": 401393793,
-        "contestId": 50,
-        "index": "A",
-        "name": "Domino piling",
-        "verdict": "OK",
-        "time": 1796795500
       }
     ]
   },
