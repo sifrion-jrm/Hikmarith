@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-16T17:20:04.250206+00:00",
+  "archiveUpdatedAt": "2026-12-16T18:18:47.492356+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-16T17:20:04.250168+00:00",
+    "updatedAt": "2026-12-16T18:18:47.492308+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -954,11 +954,57 @@
           "implementation"
         ],
         "date": "2026-12-16"
+      },
+      {
+        "id": "1328A",
+        "contestId": 1328,
+        "index": "A",
+        "name": "Divisibility Problem",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "date": "2026-12-16"
+      },
+      {
+        "id": "705A",
+        "contestId": 705,
+        "index": "A",
+        "name": "Hulk",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-17"
       }
     ],
-    "submissions": 69,
+    "submissions": 72,
     "truncated": false,
     "recent": [
+      {
+        "id": 402503327,
+        "contestId": 705,
+        "index": "A",
+        "name": "Hulk",
+        "verdict": "OK",
+        "time": 1797444962
+      },
+      {
+        "id": 402501474,
+        "contestId": 1328,
+        "index": "A",
+        "name": "Divisibility Problem",
+        "verdict": "OK",
+        "time": 1797443938
+      },
+      {
+        "id": 402500646,
+        "contestId": 1328,
+        "index": "A",
+        "name": "Divisibility Problem",
+        "verdict": "TIME_LIMIT_EXCEEDED",
+        "time": 1797443489
+      },
       {
         "id": 402444563,
         "contestId": 61,
@@ -1174,30 +1220,6 @@
         "name": "Word Capitalization",
         "verdict": "OK",
         "time": 1797244400
-      },
-      {
-        "id": 402092023,
-        "contestId": 617,
-        "index": "A",
-        "name": "Elephant",
-        "verdict": "OK",
-        "time": 1797244226
-      },
-      {
-        "id": 402086324,
-        "contestId": 617,
-        "index": "A",
-        "name": "Elephant",
-        "verdict": "OK",
-        "time": 1797240523
-      },
-      {
-        "id": 402083250,
-        "contestId": 281,
-        "index": "A",
-        "name": "Word Capitalization",
-        "verdict": "OK",
-        "time": 1797238476
       }
     ]
   },
