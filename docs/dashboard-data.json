@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-16T09:37:50.008987+00:00",
+  "archiveUpdatedAt": "2026-12-16T10:33:31.468476+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-16T09:37:50.008952+00:00",
+    "updatedAt": "2026-12-16T10:33:31.468435+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -932,11 +932,38 @@
           "implementation"
         ],
         "date": "2026-12-16"
+      },
+      {
+        "id": "228A",
+        "contestId": 228,
+        "index": "A",
+        "name": "Is your horseshoe on the other hoof?",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-16"
       }
     ],
-    "submissions": 66,
+    "submissions": 68,
     "truncated": false,
     "recent": [
+      {
+        "id": 402441133,
+        "contestId": 228,
+        "index": "A",
+        "name": "Is your horseshoe on the other hoof?",
+        "verdict": "OK",
+        "time": 1797415930
+      },
+      {
+        "id": 402440982,
+        "contestId": 228,
+        "index": "A",
+        "name": "Is your horseshoe on the other hoof?",
+        "verdict": "WRONG_ANSWER",
+        "time": 1797415844
+      },
       {
         "id": 402389971,
         "contestId": 344,
@@ -1160,22 +1187,6 @@
         "name": "Bear and Big Brother",
         "verdict": "OK",
         "time": 1797238313
-      },
-      {
-        "id": 402082899,
-        "contestId": 791,
-        "index": "A",
-        "name": "Bear and Big Brother",
-        "verdict": "OK",
-        "time": 1797238227
-      },
-      {
-        "id": 402081205,
-        "contestId": 443,
-        "index": "A",
-        "name": "Anton and Letters",
-        "verdict": "OK",
-        "time": 1797237058
       }
     ]
   },
