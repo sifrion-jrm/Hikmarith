@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-16T18:18:47.492356+00:00",
+  "archiveUpdatedAt": "2026-12-16T19:24:56.327314+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-16T18:18:47.492308+00:00",
+    "updatedAt": "2026-12-16T19:24:56.327282+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -976,11 +976,31 @@
           "implementation"
         ],
         "date": "2026-12-17"
+      },
+      {
+        "id": "520A",
+        "contestId": 520,
+        "index": "A",
+        "name": "Pangram",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-17"
       }
     ],
-    "submissions": 72,
+    "submissions": 73,
     "truncated": false,
     "recent": [
+      {
+        "id": 402505040,
+        "contestId": 520,
+        "index": "A",
+        "name": "Pangram",
+        "verdict": "OK",
+        "time": 1797445928
+      },
       {
         "id": 402503327,
         "contestId": 705,
@@ -1212,14 +1232,6 @@
         "name": "Stones on the Table",
         "verdict": "OK",
         "time": 1797245972
-      },
-      {
-        "id": 402092382,
-        "contestId": 281,
-        "index": "A",
-        "name": "Word Capitalization",
-        "verdict": "OK",
-        "time": 1797244400
       }
     ]
   },
