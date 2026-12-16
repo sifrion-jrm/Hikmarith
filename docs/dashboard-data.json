@@ -1,7 +1,237 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-16T08:38:29.846908+00:00",
+  "archiveUpdatedAt": "2026-12-16T09:37:50.008987+00:00",
   "archive": [
+    {
+      "path": "800/A_Watermelon.cpp",
+      "rating": 800,
+      "name": "Watermelon",
+      "id": "4A",
+      "contestId": 4,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "math"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Translation.cpp",
+      "rating": 800,
+      "name": "Translation",
+      "id": "41A",
+      "contestId": 41,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Domino_piling.cpp",
+      "rating": 800,
+      "name": "Domino piling",
+      "id": "50A",
+      "contestId": 50,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Word.cpp",
+      "rating": 800,
+      "name": "Word",
+      "id": "59A",
+      "contestId": 59,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Way_Too_Long_Words.cpp",
+      "rating": 800,
+      "name": "Way Too Long Words",
+      "id": "71A",
+      "contestId": 71,
+      "index": "A",
+      "tags": [
+        "strings"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Nearly_Lucky_Number.cpp",
+      "rating": 800,
+      "name": "Nearly Lucky Number",
+      "id": "110A",
+      "contestId": 110,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Petya_and_Strings.cpp",
+      "rating": 800,
+      "name": "Petya and Strings",
+      "id": "112A",
+      "contestId": 112,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/A_Tram.cpp",
+      "rating": 800,
+      "name": "Tram",
+      "id": "116A",
+      "contestId": 116,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Presents.cpp",
+      "rating": 800,
+      "name": "Presents",
+      "id": "136A",
+      "contestId": 136,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Arrival_of_the_General.cpp",
+      "rating": 800,
+      "name": "Arrival of the General",
+      "id": "144A",
+      "contestId": 144,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Next_Round.cpp",
+      "rating": 800,
+      "name": "Next Round",
+      "id": "158A",
+      "contestId": 158,
+      "index": "A",
+      "tags": [
+        "*special",
+        "implementation"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "path": "800/B_Drinks.cpp",
+      "rating": 800,
+      "name": "Drinks",
+      "id": "200B",
+      "contestId": 200,
+      "index": "B",
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Team.cpp",
+      "rating": 800,
+      "name": "Team",
+      "id": "231A",
+      "contestId": 231,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "greedy"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "path": "800/A_Boy_or_Girl.cpp",
+      "rating": 800,
+      "name": "Boy or Girl",
+      "id": "236A",
+      "contestId": 236,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "path": "800/A_Stones_on_the_Table.cpp",
+      "rating": 800,
+      "name": "Stones on the Table",
+      "id": "266A",
+      "contestId": 266,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/B_Queue_at_the_School.cpp",
+      "rating": 800,
+      "name": "Queue at the School",
+      "id": "266B",
+      "contestId": 266,
+      "index": "B",
+      "tags": [
+        "constructive algorithms",
+        "graph matchings",
+        "implementation",
+        "shortest paths"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Beautiful_Year.cpp",
+      "rating": 800,
+      "name": "Beautiful Year",
+      "id": "271A",
+      "contestId": 271,
+      "index": "A",
+      "tags": [
+        "brute force"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Word_Capitalization.cpp",
+      "rating": 800,
+      "name": "Word Capitalization",
+      "id": "281A",
+      "contestId": 281,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-14"
+    },
     {
       "path": "800/A_Bit.cpp",
       "rating": 800,
@@ -15,314 +245,170 @@
       "date": "2026-11-30"
     },
     {
-      "path": "800/A_Anton_and_Danik.cpp",
-      "rating": 800,
-      "name": "Anton and Danik",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Anton_and_Letters.cpp",
-      "rating": 800,
-      "name": "Anton and Letters",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Arrival_of_the_General.cpp",
-      "rating": 800,
-      "name": "Arrival of the General",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Bear_and_Big_Brother.cpp",
-      "rating": 800,
-      "name": "Bear and Big Brother",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Beautiful_Year.cpp",
-      "rating": 800,
-      "name": "Beautiful Year",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Boy_or_Girl.cpp",
-      "rating": 800,
-      "name": "Boy or Girl",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-09"
-    },
-    {
-      "path": "800/A_Calculating_Function.cpp",
-      "rating": 800,
-      "name": "Calculating Function",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Domino_piling.cpp",
-      "rating": 800,
-      "name": "Domino piling",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-05"
-    },
-    {
-      "path": "800/B_Drinks.cpp",
-      "rating": 800,
-      "name": "Drinks",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Elephant.cpp",
-      "rating": 800,
-      "name": "Elephant",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_George_and_Accommodation.cpp",
-      "rating": 800,
-      "name": "George and Accommodation",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
       "path": "800/A_Helpful_Maths.cpp",
       "rating": 800,
       "name": "Helpful Maths",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "339A",
+      "contestId": 339,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings",
+        "strings"
+      ],
       "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_In_Search_of_an_Easy_Problem.cpp",
-      "rating": 800,
-      "name": "In Search of an Easy Problem",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
     },
     {
       "path": "800/A_Magnets.cpp",
       "rating": 800,
       "name": "Magnets",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Nearly_Lucky_Number.cpp",
-      "rating": 800,
-      "name": "Nearly Lucky Number",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Next_Round.cpp",
-      "rating": 800,
-      "name": "Next Round",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-05"
-    },
-    {
-      "path": "800/A_Petya_and_Strings.cpp",
-      "rating": 800,
-      "name": "Petya and Strings",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-05"
-    },
-    {
-      "path": "800/A_Presents.cpp",
-      "rating": 800,
-      "name": "Presents",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/B_Queue_at_the_School.cpp",
-      "rating": 800,
-      "name": "Queue at the School",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "344A",
+      "contestId": 344,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
       "date": "2026-12-16"
     },
     {
       "path": "800/A_Sereja_and_Dima.cpp",
       "rating": 800,
       "name": "Sereja and Dima",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "381A",
+      "contestId": 381,
+      "index": "A",
+      "tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ],
       "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_Anton_and_Letters.cpp",
+      "rating": 800,
+      "name": "Anton and Letters",
+      "id": "443A",
+      "contestId": 443,
+      "index": "A",
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_George_and_Accommodation.cpp",
+      "rating": 800,
+      "name": "George and Accommodation",
+      "id": "467A",
+      "contestId": 467,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "path": "800/A_Calculating_Function.cpp",
+      "rating": 800,
+      "name": "Calculating Function",
+      "id": "486A",
+      "contestId": 486,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "math"
+      ],
+      "date": "2026-12-16"
     },
     {
       "path": "800/A_Soldier_and_Bananas.cpp",
       "rating": 800,
       "name": "Soldier and Bananas",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "546A",
+      "contestId": 546,
+      "index": "A",
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ],
       "date": "2026-12-14"
     },
     {
-      "path": "800/A_Stones_on_the_Table.cpp",
+      "path": "800/A_Elephant.cpp",
       "rating": 800,
-      "name": "Stones on the Table",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "name": "Elephant",
+      "id": "617A",
+      "contestId": 617,
+      "index": "A",
+      "tags": [
+        "math"
+      ],
       "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Team.cpp",
-      "rating": 800,
-      "name": "Team",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-11-30"
-    },
-    {
-      "path": "800/A_Tram.cpp",
-      "rating": 800,
-      "name": "Tram",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
-    },
-    {
-      "path": "800/A_Translation.cpp",
-      "rating": 800,
-      "name": "Translation",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-16"
     },
     {
       "path": "800/A_Vanya_and_Fence.cpp",
       "rating": 800,
       "name": "Vanya and Fence",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "677A",
+      "contestId": 677,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
       "date": "2026-12-16"
     },
     {
-      "path": "800/A_Watermelon.cpp",
+      "path": "800/A_Anton_and_Danik.cpp",
       "rating": 800,
-      "name": "Watermelon",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-11-30"
+      "name": "Anton and Danik",
+      "id": "734A",
+      "contestId": 734,
+      "index": "A",
+      "tags": [
+        "implementation",
+        "strings"
+      ],
+      "date": "2026-12-16"
     },
     {
-      "path": "800/A_Way_Too_Long_Words.cpp",
+      "path": "800/A_Bear_and_Big_Brother.cpp",
       "rating": 800,
-      "name": "Way Too Long Words",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-11-30"
-    },
-    {
-      "path": "800/A_Word.cpp",
-      "rating": 800,
-      "name": "Word",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
-      "date": "2026-12-14"
-    },
-    {
-      "path": "800/A_Word_Capitalization.cpp",
-      "rating": 800,
-      "name": "Word Capitalization",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "name": "Bear and Big Brother",
+      "id": "791A",
+      "contestId": 791,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
       "date": "2026-12-14"
     },
     {
       "path": "800/A_Wrong_Subtraction.cpp",
       "rating": 800,
       "name": "Wrong Subtraction",
-      "id": null,
-      "contestId": null,
-      "index": null,
-      "tags": [],
+      "id": "977A",
+      "contestId": 977,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
       "date": "2026-12-14"
+    },
+    {
+      "path": "800/A_In_Search_of_an_Easy_Problem.cpp",
+      "rating": 800,
+      "name": "In Search of an Easy Problem",
+      "id": "1030A",
+      "contestId": 1030,
+      "index": "A",
+      "tags": [
+        "implementation"
+      ],
+      "date": "2026-12-16"
     }
   ],
   "config": {
@@ -340,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-16T08:38:29.846876+00:00",
+    "updatedAt": "2026-12-16T09:37:50.008952+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,

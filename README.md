@@ -25,7 +25,7 @@ Search and filter problems, compare archived files with accepted Codeforces prob
 ## The archive
 
 <!-- ARCHIVE:START -->
-**32 archived files** · **1 matched problems** · **1 topics** · **24/10 files this week**
+**32 archived files** · **32 matched problems** · **11 topics** · **24/10 files this week**
 
 | Rating | Archived | Practice target | Browse |
 | :--- | ---: | :--- | :--- |

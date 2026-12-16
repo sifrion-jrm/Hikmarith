@@ -10,7 +10,7 @@
 <text x="285" y="151" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E4D5B2">1</text>
 <rect x="508" y="83" width="222" height="92" rx="6" fill="#1A2A24"/>
 <text x="523" y="108" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#C9AF73">TOPICS</text>
-<text x="523" y="151" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E4D5B2">1</text>
+<text x="523" y="151" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E4D5B2">11</text>
 <rect x="746" y="83" width="222" height="92" rx="6" fill="#1A2A24"/>
 <text x="761" y="108" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#C9AF73">STREAK</text>
 <text x="761" y="151" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#E4D5B2">1d</text>
@@ -49,7 +49,27 @@
 <text x="520" y="261" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">implementation</text>
 <rect x="700" y="250" width="215" height="10" rx="6" fill="#304238"/>
 <rect x="700" y="250" width="215.0" height="10" rx="6" fill="#80B49A"/>
-<text x="925" y="261" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">1</text>
+<text x="925" y="261" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">26</text>
+<text x="520" y="289" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">strings</text>
+<rect x="700" y="278" width="215" height="10" rx="6" fill="#304238"/>
+<rect x="700" y="278" width="66.15384615384616" height="10" rx="6" fill="#80B49A"/>
+<text x="925" y="289" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">8</text>
+<text x="520" y="317" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">math</text>
+<rect x="700" y="306" width="215" height="10" rx="6" fill="#304238"/>
+<rect x="700" y="306" width="49.61538461538461" height="10" rx="6" fill="#80B49A"/>
+<text x="925" y="317" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">6</text>
+<text x="520" y="345" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">brute force</text>
+<rect x="700" y="334" width="215" height="10" rx="6" fill="#304238"/>
+<rect x="700" y="334" width="41.34615384615385" height="10" rx="6" fill="#80B49A"/>
+<text x="925" y="345" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">5</text>
+<text x="520" y="373" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">greedy</text>
+<rect x="700" y="362" width="215" height="10" rx="6" fill="#304238"/>
+<rect x="700" y="362" width="33.07692307692308" height="10" rx="6" fill="#80B49A"/>
+<text x="925" y="373" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">4</text>
+<text x="520" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#E4D5B2">constructive algorithms</text>
+<rect x="700" y="390" width="215" height="10" rx="6" fill="#304238"/>
+<rect x="700" y="390" width="16.53846153846154" height="10" rx="6" fill="#80B49A"/>
+<text x="925" y="401" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#A5B4A9">2</text>
 <text x="50" y="425" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#A5B4A9">50 per rating by default · full table below</text>
 <text x="520" y="425" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#A5B4A9">A problem may have multiple tags</text>
 <rect x="32" y="457" width="936" height="171" rx="6" fill="#1A2A24"/>
