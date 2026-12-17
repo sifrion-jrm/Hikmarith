@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/banner.png" alt="Hikmarith — Wisdom Through Logic" width="100%"></p>
+<p align="center"><img src="assets/channel-banner.webp" alt="Hikmarith — Think deeper. Solve better." width="100%"></p>
 
 <p align="center">
   <a href="#the-archive">Archive</a> · <a href="https://github.com/sifrion-jrm/Hikmarith/blob/dashboard-data/docs/problem-index.md">Problem index</a> · <a href="https://github.com/sifrion-jrm/Hikmarith/blob/dashboard-data/docs/topics.md">Topics</a> · <a href="https://github.com/sifrion-jrm/Hikmarith/blob/dashboard-data/docs/activity.md">Activity</a> · <a href="docs/learning-guide.md">Study guide</a> · <a href="https://github.com/sifrion-jrm/Hikmarith/discussions">Discussions</a>
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/problemset"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-Problemset-C9AF73?style=flat-square&labelColor=101C19&logo=codeforces"></a>
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-STL-C9AF73?style=flat-square&labelColor=101C19&logo=cplusplus">
+  <a href="https://codeforces.com/problemset"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-Problemset-5AE2C1?style=flat-square&labelColor=07151B&logo=codeforces"></a>
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-STL-5AE2C1?style=flat-square&labelColor=07151B&logo=cplusplus">
   <a href="https://github.com/sifrion-jrm/Hikmarith/actions/workflows/archive.yml"><img alt="Archive automation" src="https://github.com/sifrion-jrm/Hikmarith/actions/workflows/archive.yml/badge.svg"></a>
 </p>
 
@@ -16,7 +16,7 @@
 
 ## The dashboard
 
-<p align="center"><a href="https://sifrion-jrm.github.io/Hikmarith/"><img src="https://img.shields.io/badge/OPEN_LIVE_DASHBOARD-ARCHIVE_INTELLIGENCE-C9AF73?style=for-the-badge&labelColor=101C19" alt="Open interactive dashboard"></a></p>
+<p align="center"><a href="https://sifrion-jrm.github.io/Hikmarith/"><img src="https://img.shields.io/badge/OPEN_LIVE_DASHBOARD-ARCHIVE_INTELLIGENCE-5AE2C1?style=for-the-badge&labelColor=07151B" alt="Open interactive dashboard"></a></p>
 
 **[Launch the interactive Hikmarith dashboard →](https://sifrion-jrm.github.io/Hikmarith/)**
 
@@ -59,4 +59,4 @@ Try the problem before opening its solution. If you find a mistake, [open an iss
 
 ---
 
-<p align="center"><img src="assets/logo.svg" width="54" alt="Hikmarith emblem"><br><sub>H I K M A R I T H &nbsp; · &nbsp; <a href="https://github.com/sifrion-jrm">sifrion-jrm</a></sub></p>
+<p align="center"><img src="assets/channel-logo.webp" width="54" alt="Hikmarith emblem"><br><sub>H I K M A R I T H &nbsp; · &nbsp; <a href="https://github.com/sifrion-jrm">sifrion-jrm</a></sub></p>
