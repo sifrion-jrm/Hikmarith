@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-18T12:21:19.328842+00:00",
+  "archiveUpdatedAt": "2026-12-18T13:38:37.671143+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-18T12:21:19.328805+00:00",
+    "updatedAt": "2026-12-18T13:38:37.671099+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -988,11 +988,47 @@
           "strings"
         ],
         "date": "2026-12-17"
+      },
+      {
+        "id": "996A",
+        "contestId": 996,
+        "index": "A",
+        "name": "Hit the Lottery",
+        "rating": 800,
+        "tags": [
+          "dp",
+          "greedy"
+        ],
+        "date": "2026-12-18"
       }
     ],
-    "submissions": 73,
+    "submissions": 76,
     "truncated": false,
     "recent": [
+      {
+        "id": 402702199,
+        "contestId": 469,
+        "index": "A",
+        "name": "I Wanna Be the Guy",
+        "verdict": "TESTING",
+        "time": 1797601080
+      },
+      {
+        "id": 402699539,
+        "contestId": 469,
+        "index": "A",
+        "name": "I Wanna Be the Guy",
+        "verdict": "WRONG_ANSWER",
+        "time": 1797599808
+      },
+      {
+        "id": 402699425,
+        "contestId": 996,
+        "index": "A",
+        "name": "Hit the Lottery",
+        "verdict": "OK",
+        "time": 1797599760
+      },
       {
         "id": 402505040,
         "contestId": 520,
@@ -1208,30 +1244,6 @@
         "name": "Word",
         "verdict": "OK",
         "time": 1797250780
-      },
-      {
-        "id": 402102660,
-        "contestId": 546,
-        "index": "A",
-        "name": "Soldier and Bananas",
-        "verdict": "OK",
-        "time": 1797250342
-      },
-      {
-        "id": 402102228,
-        "contestId": 546,
-        "index": "A",
-        "name": "Soldier and Bananas",
-        "verdict": "WRONG_ANSWER",
-        "time": 1797250093
-      },
-      {
-        "id": 402095230,
-        "contestId": 266,
-        "index": "A",
-        "name": "Stones on the Table",
-        "verdict": "OK",
-        "time": 1797245972
       }
     ]
   },
