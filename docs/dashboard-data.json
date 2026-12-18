@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-18T13:38:37.671143+00:00",
+  "archiveUpdatedAt": "2026-12-18T14:30:14.409481+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-18T13:38:37.671099+00:00",
+    "updatedAt": "2026-12-18T14:30:14.409445+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1000,17 +1000,37 @@
           "greedy"
         ],
         "date": "2026-12-18"
+      },
+      {
+        "id": "469A",
+        "contestId": 469,
+        "index": "A",
+        "name": "I Wanna Be the Guy",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "date": "2026-12-18"
       }
     ],
-    "submissions": 76,
+    "submissions": 77,
     "truncated": false,
     "recent": [
+      {
+        "id": 402703407,
+        "contestId": 148,
+        "index": "A",
+        "name": "Insomnia cure",
+        "verdict": "WRONG_ANSWER",
+        "time": 1797601662
+      },
       {
         "id": 402702199,
         "contestId": 469,
         "index": "A",
         "name": "I Wanna Be the Guy",
-        "verdict": "TESTING",
+        "verdict": "OK",
         "time": 1797601080
       },
       {
@@ -1236,14 +1256,6 @@
         "name": "Wrong Subtraction",
         "verdict": "OK",
         "time": 1797251265
-      },
-      {
-        "id": 402103463,
-        "contestId": 59,
-        "index": "A",
-        "name": "Word",
-        "verdict": "OK",
-        "time": 1797250780
       }
     ]
   },
