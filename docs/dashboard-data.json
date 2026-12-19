@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-19T13:10:49.048766+00:00",
+  "archiveUpdatedAt": "2026-12-19T13:51:52.734273+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-19T13:10:49.048722+00:00",
+    "updatedAt": "2026-12-19T13:51:52.734240+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1071,11 +1071,51 @@
           "math"
         ],
         "date": "2026-12-19"
+      },
+      {
+        "id": "1335A",
+        "contestId": 1335,
+        "index": "A",
+        "name": "Candies and Two Sisters",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "date": "2026-12-19"
+      },
+      {
+        "id": "1899A",
+        "contestId": 1899,
+        "index": "A",
+        "name": "Game with Integers",
+        "rating": 800,
+        "tags": [
+          "games",
+          "math",
+          "number theory"
+        ],
+        "date": "2026-12-19"
       }
     ],
-    "submissions": 82,
+    "submissions": 84,
     "truncated": false,
     "recent": [
+      {
+        "id": 402821150,
+        "contestId": 1899,
+        "index": "A",
+        "name": "Game with Integers",
+        "verdict": "OK",
+        "time": 1797687793
+      },
+      {
+        "id": 402819138,
+        "contestId": 1335,
+        "index": "A",
+        "name": "Candies and Two Sisters",
+        "verdict": "OK",
+        "time": 1797686740
+      },
       {
         "id": 402805182,
         "contestId": 1352,
@@ -1299,22 +1339,6 @@
         "name": "Beautiful Year",
         "verdict": "OK",
         "time": 1797346285
-      },
-      {
-        "id": 402207518,
-        "contestId": 677,
-        "index": "A",
-        "name": "Vanya and Fence",
-        "verdict": "OK",
-        "time": 1797282349
-      },
-      {
-        "id": 402207296,
-        "contestId": 41,
-        "index": "A",
-        "name": "Translation",
-        "verdict": "OK",
-        "time": 1797282112
       }
     ]
   },
