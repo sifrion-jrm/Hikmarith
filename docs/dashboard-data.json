@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-19T13:51:52.734273+00:00",
+  "archiveUpdatedAt": "2026-12-19T14:47:26.117189+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-19T13:51:52.734240+00:00",
+    "updatedAt": "2026-12-19T14:47:26.117153+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1095,11 +1095,30 @@
           "number theory"
         ],
         "date": "2026-12-19"
+      },
+      {
+        "id": "268A",
+        "contestId": 268,
+        "index": "A",
+        "name": "Games",
+        "rating": 800,
+        "tags": [
+          "brute force"
+        ],
+        "date": "2026-12-19"
       }
     ],
-    "submissions": 84,
+    "submissions": 85,
     "truncated": false,
     "recent": [
+      {
+        "id": 402824146,
+        "contestId": 268,
+        "index": "A",
+        "name": "Games",
+        "verdict": "OK",
+        "time": 1797689352
+      },
       {
         "id": 402821150,
         "contestId": 1899,
@@ -1331,14 +1350,6 @@
         "name": "Insert a Number",
         "verdict": "OK",
         "time": 1797351639
-      },
-      {
-        "id": 402313361,
-        "contestId": 271,
-        "index": "A",
-        "name": "Beautiful Year",
-        "verdict": "OK",
-        "time": 1797346285
       }
     ]
   },
