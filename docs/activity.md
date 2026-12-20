@@ -4,12 +4,13 @@
 
 Dates reflect first Git additions of files still in the archive (Bangladesh time), not actual solve dates. Renames can reset the date. Files without history are excluded.
 
-As of **2026-12-20** · **5** active days · **0** current streak (days) · **1** best streak (days) · **24/10** this week · **0** files without history.
+As of **2026-12-21** · **5** active days · **0** current streak (days) · **1** best streak (days) · **0/10** this week · **0** files without history.
 
 ## Last eight weeks
 
 | Week starting (Monday) | Files added |
 | :--- | ---: |
+| 2026-12-21 | 0 |
 | 2026-12-14 | 24 |
 | 2026-12-07 | 1 |
 | 2026-11-30 | 7 |
@@ -17,7 +18,6 @@ As of **2026-12-20** · **5** active days · **0** current streak (days) · **1*
 | 2026-11-16 | 0 |
 | 2026-11-09 | 0 |
 | 2026-11-02 | 0 |
-| 2026-10-26 | 0 |
 
 ## Recent additions
 
