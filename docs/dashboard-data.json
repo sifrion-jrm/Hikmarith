@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-22T05:59:59.069263+00:00",
+  "archiveUpdatedAt": "2026-12-22T07:27:33.784567+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-22T05:59:59.069219+00:00",
+    "updatedAt": "2026-12-22T07:27:33.784530+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1108,9 +1108,17 @@
         "date": "2026-12-19"
       }
     ],
-    "submissions": 85,
+    "submissions": 86,
     "truncated": false,
     "recent": [
+      {
+        "id": 403145269,
+        "contestId": 268,
+        "index": "A",
+        "name": "Games",
+        "verdict": "OK",
+        "time": 1797919424
+      },
       {
         "id": 402824146,
         "contestId": 268,
@@ -1342,14 +1350,6 @@
         "name": "Cut by GCD",
         "verdict": "OK",
         "time": 1797352306
-      },
-      {
-        "id": 402354745,
-        "contestId": 2297,
-        "index": "A",
-        "name": "Insert a Number",
-        "verdict": "OK",
-        "time": 1797351639
       }
     ]
   },
