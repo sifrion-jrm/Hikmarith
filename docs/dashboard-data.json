@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-23T13:17:45.475819+00:00",
+  "archiveUpdatedAt": "2026-12-23T14:34:34.165723+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-23T13:17:45.475780+00:00",
+    "updatedAt": "2026-12-23T14:34:34.165685+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1167,11 +1167,80 @@
           "number theory"
         ],
         "date": "2026-12-23"
+      },
+      {
+        "id": "151A",
+        "contestId": 151,
+        "index": "A",
+        "name": "Soft Drinking",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "date": "2026-12-23"
+      },
+      {
+        "id": "155A",
+        "contestId": 155,
+        "index": "A",
+        "name": "I_love_\\%username\\%",
+        "rating": 800,
+        "tags": [
+          "brute force"
+        ],
+        "date": "2026-12-23"
+      },
+      {
+        "id": "750A",
+        "contestId": 750,
+        "index": "A",
+        "name": "New Year and Hurry",
+        "rating": 800,
+        "tags": [
+          "binary search",
+          "brute force",
+          "implementation",
+          "math"
+        ],
+        "date": "2026-12-23"
       }
     ],
-    "submissions": 91,
+    "submissions": 95,
     "truncated": false,
     "recent": [
+      {
+        "id": 403358038,
+        "contestId": 750,
+        "index": "A",
+        "name": "New Year and Hurry",
+        "verdict": "OK",
+        "time": 1798033465
+      },
+      {
+        "id": 403357419,
+        "contestId": 155,
+        "index": "A",
+        "name": "I_love_\\%username\\%",
+        "verdict": "OK",
+        "time": 1798033073
+      },
+      {
+        "id": 403356332,
+        "contestId": 151,
+        "index": "A",
+        "name": "Soft Drinking",
+        "verdict": "OK",
+        "time": 1798032386
+      },
+      {
+        "id": 403356279,
+        "contestId": 151,
+        "index": "A",
+        "name": "Soft Drinking",
+        "verdict": "WRONG_ANSWER",
+        "time": 1798032356
+      },
       {
         "id": 403355246,
         "contestId": 630,
@@ -1379,38 +1448,6 @@
         "name": "Magnets",
         "verdict": "OK",
         "time": 1797374249
-      },
-      {
-        "id": 402389942,
-        "contestId": 200,
-        "index": "B",
-        "name": "Drinks",
-        "verdict": "OK",
-        "time": 1797374207
-      },
-      {
-        "id": 402388379,
-        "contestId": 486,
-        "index": "A",
-        "name": "Calculating Function",
-        "verdict": "OK",
-        "time": 1797372953
-      },
-      {
-        "id": 402388101,
-        "contestId": 467,
-        "index": "A",
-        "name": "George and Accommodation",
-        "verdict": "OK",
-        "time": 1797372589
-      },
-      {
-        "id": 402387974,
-        "contestId": 486,
-        "index": "A",
-        "name": "Calculating Function",
-        "verdict": "TIME_LIMIT_EXCEEDED",
-        "time": 1797372427
       }
     ]
   },
