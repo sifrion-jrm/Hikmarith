@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-23T11:55:42.117105+00:00",
+  "archiveUpdatedAt": "2026-12-23T13:17:45.475819+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-23T11:55:42.117071+00:00",
+    "updatedAt": "2026-12-23T13:17:45.475780+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1119,11 +1119,91 @@
           "strings"
         ],
         "date": "2026-12-23"
+      },
+      {
+        "id": "723A",
+        "contestId": 723,
+        "index": "A",
+        "name": "The New Year: Meeting Friends",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math",
+          "sortings"
+        ],
+        "date": "2026-12-23"
+      },
+      {
+        "id": "1703A",
+        "contestId": 1703,
+        "index": "A",
+        "name": "YES or YES?",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "strings"
+        ],
+        "date": "2026-12-23"
+      },
+      {
+        "id": "427A",
+        "contestId": 427,
+        "index": "A",
+        "name": "Police Recruits",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "date": "2026-12-23"
+      },
+      {
+        "id": "630A",
+        "contestId": 630,
+        "index": "A",
+        "name": "Again Twenty Five!",
+        "rating": 800,
+        "tags": [
+          "number theory"
+        ],
+        "date": "2026-12-23"
       }
     ],
-    "submissions": 87,
+    "submissions": 91,
     "truncated": false,
     "recent": [
+      {
+        "id": 403355246,
+        "contestId": 630,
+        "index": "A",
+        "name": "Again Twenty Five!",
+        "verdict": "OK",
+        "time": 1798031696
+      },
+      {
+        "id": 403354963,
+        "contestId": 427,
+        "index": "A",
+        "name": "Police Recruits",
+        "verdict": "OK",
+        "time": 1798031519
+      },
+      {
+        "id": 403351824,
+        "contestId": 1703,
+        "index": "A",
+        "name": "YES or YES?",
+        "verdict": "OK",
+        "time": 1798029516
+      },
+      {
+        "id": 403350982,
+        "contestId": 723,
+        "index": "A",
+        "name": "The New Year: Meeting Friends",
+        "verdict": "OK",
+        "time": 1798029010
+      },
       {
         "id": 403347016,
         "contestId": 141,
@@ -1331,38 +1411,6 @@
         "name": "Calculating Function",
         "verdict": "TIME_LIMIT_EXCEEDED",
         "time": 1797372427
-      },
-      {
-        "id": 402387788,
-        "contestId": 266,
-        "index": "B",
-        "name": "Queue at the School",
-        "verdict": "OK",
-        "time": 1797372190
-      },
-      {
-        "id": 402386892,
-        "contestId": 136,
-        "index": "A",
-        "name": "Presents",
-        "verdict": "OK",
-        "time": 1797371102
-      },
-      {
-        "id": 402364206,
-        "contestId": 116,
-        "index": "A",
-        "name": "Tram",
-        "verdict": "OK",
-        "time": 1797355175
-      },
-      {
-        "id": 402363822,
-        "contestId": 1030,
-        "index": "A",
-        "name": "In Search of an Easy Problem",
-        "verdict": "OK",
-        "time": 1797355005
       }
     ]
   },
