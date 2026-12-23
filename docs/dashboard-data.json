@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-23T10:58:54.537942+00:00",
+  "archiveUpdatedAt": "2026-12-23T11:55:42.117105+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-23T10:58:54.537893+00:00",
+    "updatedAt": "2026-12-23T11:55:42.117071+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1106,11 +1106,32 @@
           "brute force"
         ],
         "date": "2026-12-19"
+      },
+      {
+        "id": "141A",
+        "contestId": 141,
+        "index": "A",
+        "name": "Amusing Joke",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "sortings",
+          "strings"
+        ],
+        "date": "2026-12-23"
       }
     ],
-    "submissions": 86,
+    "submissions": 87,
     "truncated": false,
     "recent": [
+      {
+        "id": 403347016,
+        "contestId": 141,
+        "index": "A",
+        "name": "Amusing Joke",
+        "verdict": "OK",
+        "time": 1798026424
+      },
       {
         "id": 403145269,
         "contestId": 268,
@@ -1342,14 +1363,6 @@
         "name": "In Search of an Easy Problem",
         "verdict": "OK",
         "time": 1797355005
-      },
-      {
-        "id": 402358274,
-        "contestId": 2297,
-        "index": "B",
-        "name": "Cut by GCD",
-        "verdict": "OK",
-        "time": 1797352306
       }
     ]
   },
