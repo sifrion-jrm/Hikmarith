@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-26T15:47:32.563966+00:00",
+  "archiveUpdatedAt": "2026-12-26T16:50:30.726387+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-26T15:47:32.563927+00:00",
+    "updatedAt": "2026-12-26T16:50:30.726348+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 909,
@@ -1206,9 +1206,25 @@
         "date": "2026-12-23"
       }
     ],
-    "submissions": 95,
+    "submissions": 97,
     "truncated": false,
     "recent": [
+      {
+        "id": 403744295,
+        "contestId": 2300,
+        "index": "B",
+        "name": "Fish Love Bottle",
+        "verdict": "TESTING",
+        "time": 1798303430
+      },
+      {
+        "id": 403736264,
+        "contestId": 2300,
+        "index": "A",
+        "name": "Blue Candies Only",
+        "verdict": "TESTING",
+        "time": 1798301700
+      },
       {
         "id": 403358038,
         "contestId": 750,
@@ -1432,22 +1448,6 @@
         "name": "Is your horseshoe on the other hoof?",
         "verdict": "OK",
         "time": 1797415930
-      },
-      {
-        "id": 402440982,
-        "contestId": 228,
-        "index": "A",
-        "name": "Is your horseshoe on the other hoof?",
-        "verdict": "WRONG_ANSWER",
-        "time": 1797415844
-      },
-      {
-        "id": 402389971,
-        "contestId": 344,
-        "index": "A",
-        "name": "Magnets",
-        "verdict": "OK",
-        "time": 1797374249
       }
     ]
   },
