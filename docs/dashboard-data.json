@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-26T16:50:30.726387+00:00",
+  "archiveUpdatedAt": "2026-12-26T17:45:13.178073+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,11 +426,11 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-26T16:50:30.726348+00:00",
+    "updatedAt": "2026-12-26T17:45:13.178022+00:00",
     "profile": {
       "handle": "EtherealMashfe",
-      "rating": 909,
-      "maxRating": 909,
+      "rating": 987,
+      "maxRating": 987,
       "rank": "newbie",
       "maxRank": "newbie"
     },
@@ -458,6 +458,14 @@
         "oldRating": 722,
         "newRating": 909,
         "rank": 6378
+      },
+      {
+        "contestId": 2300,
+        "contestName": "Codeforces Round 1144 (Div. 2)",
+        "ratingUpdateTimeSeconds": 1798303500,
+        "oldRating": 909,
+        "newRating": 987,
+        "rank": 7462
       }
     ],
     "solved": [
@@ -1204,6 +1212,31 @@
           "math"
         ],
         "date": "2026-12-23"
+      },
+      {
+        "id": "2300A",
+        "contestId": 2300,
+        "index": "A",
+        "name": "Blue Candies Only",
+        "rating": null,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "date": "2026-12-26"
+      },
+      {
+        "id": "2300B",
+        "contestId": 2300,
+        "index": "B",
+        "name": "Fish Love Bottle",
+        "rating": null,
+        "tags": [
+          "games",
+          "math"
+        ],
+        "date": "2026-12-26"
       }
     ],
     "submissions": 97,
@@ -1214,7 +1247,7 @@
         "contestId": 2300,
         "index": "B",
         "name": "Fish Love Bottle",
-        "verdict": "TESTING",
+        "verdict": "OK",
         "time": 1798303430
       },
       {
@@ -1222,7 +1255,7 @@
         "contestId": 2300,
         "index": "A",
         "name": "Blue Candies Only",
-        "verdict": "TESTING",
+        "verdict": "OK",
         "time": 1798301700
       },
       {
