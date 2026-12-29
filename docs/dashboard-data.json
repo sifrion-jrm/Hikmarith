@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-29T21:24:41.493946+00:00",
+  "archiveUpdatedAt": "2026-12-29T22:17:17.500973+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-29T21:24:41.493895+00:00",
+    "updatedAt": "2026-12-29T22:17:17.500932+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 1024,
@@ -1256,7 +1256,6 @@
         "tags": [
           "2-sat",
           "brute force",
-          "graph matchings",
           "greedy",
           "sortings"
         ],
@@ -1269,8 +1268,7 @@
         "name": "Eating Contest",
         "rating": 800,
         "tags": [
-          "games",
-          "graph matchings"
+          "games"
         ],
         "date": "2026-12-29"
       }
