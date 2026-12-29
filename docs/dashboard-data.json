@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-29T14:30:44.173885+00:00",
+  "archiveUpdatedAt": "2026-12-29T15:31:34.737722+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-29T14:30:44.173828+00:00",
+    "updatedAt": "2026-12-29T15:31:34.737678+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 987,
@@ -830,7 +830,7 @@
         "contestId": 2297,
         "index": "A",
         "name": "Insert a Number",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "greedy"
         ],
@@ -841,7 +841,7 @@
         "contestId": 2297,
         "index": "B",
         "name": "Cut by GCD",
-        "rating": null,
+        "rating": 1100,
         "tags": [
           "math",
           "number theory"
@@ -1218,7 +1218,7 @@
         "contestId": 2300,
         "index": "A",
         "name": "Blue Candies Only",
-        "rating": null,
+        "rating": 800,
         "tags": [
           "brute force",
           "greedy",
@@ -1231,7 +1231,7 @@
         "contestId": 2300,
         "index": "B",
         "name": "Fish Love Bottle",
-        "rating": null,
+        "rating": 900,
         "tags": [
           "games",
           "greedy",
