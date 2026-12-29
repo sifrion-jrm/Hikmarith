@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-29T17:29:26.790463+00:00",
+  "archiveUpdatedAt": "2026-12-29T18:25:02.541890+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,11 +426,11 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-29T17:29:26.790417+00:00",
+    "updatedAt": "2026-12-29T18:25:02.541851+00:00",
     "profile": {
       "handle": "EtherealMashfe",
-      "rating": 987,
-      "maxRating": 987,
+      "rating": 1024,
+      "maxRating": 1024,
       "rank": "newbie",
       "maxRank": "newbie"
     },
@@ -466,6 +466,14 @@
         "oldRating": 909,
         "newRating": 987,
         "rank": 7462
+      },
+      {
+        "contestId": 2301,
+        "contestName": "Good Bye 2026",
+        "ratingUpdateTimeSeconds": 1798565700,
+        "oldRating": 987,
+        "newRating": 1024,
+        "rank": 11970
       }
     ],
     "solved": [
@@ -1244,14 +1252,35 @@
         "contestId": 2301,
         "index": "A",
         "name": "Deletion Game",
-        "rating": null,
-        "tags": [],
+        "rating": 800,
+        "tags": [
+          "sortings"
+        ],
+        "date": "2026-12-29"
+      },
+      {
+        "id": "2301B",
+        "contestId": 2301,
+        "index": "B",
+        "name": "Eating Contest",
+        "rating": 800,
+        "tags": [
+          "games"
+        ],
         "date": "2026-12-29"
       }
     ],
-    "submissions": 98,
+    "submissions": 99,
     "truncated": false,
     "recent": [
+      {
+        "id": 404069782,
+        "contestId": 2301,
+        "index": "B",
+        "name": "Eating Contest",
+        "verdict": "OK",
+        "time": 1798565541
+      },
       {
         "id": 404054853,
         "contestId": 2301,
@@ -1483,14 +1512,6 @@
         "name": "Divisibility Problem",
         "verdict": "TIME_LIMIT_EXCEEDED",
         "time": 1797443489
-      },
-      {
-        "id": 402444563,
-        "contestId": 61,
-        "index": "A",
-        "name": "Ultra-Fast Mathematician",
-        "verdict": "OK",
-        "time": 1797417997
       }
     ]
   },
