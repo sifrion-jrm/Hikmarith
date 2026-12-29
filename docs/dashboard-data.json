@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-29T15:31:34.737722+00:00",
+  "archiveUpdatedAt": "2026-12-29T16:31:42.926623+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-29T15:31:34.737678+00:00",
+    "updatedAt": "2026-12-29T16:31:42.926575+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 987,
@@ -1238,11 +1238,28 @@
           "math"
         ],
         "date": "2026-12-26"
+      },
+      {
+        "id": "2301A",
+        "contestId": 2301,
+        "index": "A",
+        "name": "Deletion Game",
+        "rating": null,
+        "tags": [],
+        "date": "2026-12-29"
       }
     ],
-    "submissions": 97,
+    "submissions": 98,
     "truncated": false,
     "recent": [
+      {
+        "id": 404054853,
+        "contestId": 2301,
+        "index": "A",
+        "name": "Deletion Game",
+        "verdict": "OK",
+        "time": 1798560959
+      },
       {
         "id": 403744295,
         "contestId": 2300,
@@ -1474,14 +1491,6 @@
         "name": "Ultra-Fast Mathematician",
         "verdict": "OK",
         "time": 1797417997
-      },
-      {
-        "id": 402441133,
-        "contestId": 228,
-        "index": "A",
-        "name": "Is your horseshoe on the other hoof?",
-        "verdict": "OK",
-        "time": 1797415930
       }
     ]
   },
