@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-30T09:03:44.942233+00:00",
+  "archiveUpdatedAt": "2026-12-30T10:00:02.245041+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-30T09:03:44.942191+00:00",
+    "updatedAt": "2026-12-30T10:00:02.244997+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 1024,
@@ -1254,7 +1254,6 @@
         "name": "Deletion Game",
         "rating": 800,
         "tags": [
-          "2-sat",
           "brute force",
           "greedy",
           "sortings"
