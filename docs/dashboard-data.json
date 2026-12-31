@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "archiveUpdatedAt": "2026-12-31T08:39:15.791218+00:00",
+  "archiveUpdatedAt": "2026-12-31T16:48:27.093438+00:00",
   "archive": [
     {
       "path": "800/A_Watermelon.cpp",
@@ -426,7 +426,7 @@
   },
   "handle": "EtherealMashfe",
   "codeforces": {
-    "updatedAt": "2026-12-31T08:39:15.791168+00:00",
+    "updatedAt": "2026-12-31T16:48:27.093400+00:00",
     "profile": {
       "handle": "EtherealMashfe",
       "rating": 1024,
@@ -838,7 +838,7 @@
         "contestId": 2297,
         "index": "A",
         "name": "Insert a Number",
-        "rating": 800,
+        "rating": 900,
         "tags": [
           "greedy"
         ],
